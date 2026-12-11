@@ -130,4 +130,5 @@ class Briefing:
     key_points: List[str]
     market_read: str
     watch_today: List[str]
+    conclusion: str = ""
     generated_by: str = "rules"  # rules / llm

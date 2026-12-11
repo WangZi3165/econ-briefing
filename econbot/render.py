@@ -33,6 +33,7 @@ h3:first-of-type{margin-top:0}
 .lead{margin-top:18px;padding:20px 20px;border-left:4px solid var(--accent)}
 .lead p{margin:0;font-size:19px;font-weight:600;line-height:1.55}
 .read p{margin:0;color:var(--fg)}
+.conclusion{border-left:4px solid var(--accent)}
 ul,ol{margin:0;padding-left:20px}
 li{margin:6px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}
@@ -173,6 +174,10 @@ def render_markdown(snap: Snapshot, briefing: Briefing, title: str) -> str:
         for item in briefing.watch_today:
             lines.append(f"- {item}")
         lines.append("")
+    if briefing.conclusion:
+        lines.append("## 总结")
+        lines.append(briefing.conclusion)
+        lines.append("")
     if snap.warnings:
         lines.append("## 数据说明")
         for item in snap.warnings:
@@ -283,6 +288,12 @@ def render_html(
         for item in briefing.watch_today:
             parts.append(f"<li>{e(item)}</li>")
         parts.append("</ul></section>")
+
+    if briefing.conclusion:
+        parts.append(
+            '<section class="conclusion"><h2>总结</h2>'
+            f"<p>{e(briefing.conclusion)}</p></section>"
+        )
 
     parts.append("<footer>")
     parts.append("数据来源：东方财富（行情/宏观/新闻）、FRED（美国宏观）。")
@@ -448,6 +459,13 @@ def render_email_html(snap: Snapshot, briefing: Briefing, title: str, url: str =
             out.append(f'<li style="margin:6px 0;">{e(item)}</li>')
         out.append("</ul>")
 
+    if briefing.conclusion:
+        out.append(f'<div style="{s["h2"]}">总结</div>')
+        out.append(
+            '<div style="border-left:3px solid #1f4fd8;background:#f7f9ff;padding:12px 14px;'
+            f'color:#16181d;">{e(briefing.conclusion)}</div>'
+        )
+
     out.append(f'<div style="{s["footer"]}">')
     out.append(e(_disclaimer()))
     out.append("</div>")
@@ -503,6 +521,10 @@ def render_webhook(snap: Snapshot, briefing: Briefing, title: str, url: str = ""
         lines.append("**大佬动态**")
         for item in snap.people:
             lines.append(f"- [{item.title}]({item.url})" if item.url else f"- {item.title}")
+        lines.append("")
+    if briefing.conclusion:
+        lines.append("**总结**")
+        lines.append(briefing.conclusion)
         lines.append("")
     if url:
         lines.append(f"[查看完整简报]({url})")

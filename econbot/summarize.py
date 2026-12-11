@@ -82,7 +82,77 @@ def _summarize_with_rules(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         key_points=points[:6],
         market_read=read,
         watch_today=watch,
+        conclusion=_conclusion(snap, watch),
     )
+
+
+def _conclusion(snap: Snapshot, watch: List[str]) -> str:
+    """收尾总结：把盘面、外部变量、板块结构归纳成 3–4 句判断 + 一个风险点。"""
+    sentences: List[str] = []
+
+    cn_avg = _avg_pct(_group_quotes(snap, "A股"))
+    us_avg = _avg_pct(_group_quotes(snap, "美股"))
+    gainers = [s for s in snap.sectors if s.kind == "领涨"]
+    losers = [s for s in snap.sectors if s.kind == "领跌"]
+
+    # 1. 盘面与结构
+    if cn_avg is not None:
+        direction = "回落" if cn_avg < 0 else "上涨"
+        text = f"今天A股整体{direction}（主要指数平均{cn_avg:+.2f}%）"
+        if gainers and cn_avg < 0:
+            names = "、".join(s.name for s in gainers[:2])
+            text += f"，但{names}等方向逆势活跃，指数与个股明显分化"
+        elif losers and cn_avg > 0:
+            names = "、".join(s.name for s in losers[:2])
+            text += f"，{names}等方向逆势下跌"
+        sentences.append(text + "。")
+
+    # 2. 外部变量
+    external: List[str] = []
+    if us_avg is not None:
+        external.append(f"隔夜美股平均{us_avg:+.2f}%")
+    ten_year = _indicator(snap.us, "10年期")
+    if ten_year:
+        external.append(f"美债10年期 {ten_year.fmt_value()}{_change_suffix(ten_year)}")
+    oil = _pick(snap, "原油")
+    if oil:
+        external.append(f"WTI原油{oil.fmt_change()}")
+    if external:
+        sentences.append("外部看，" + "、".join(external) + "。")
+
+    # 3. 判断
+    judgement: List[str] = []
+    policy_hit = any(
+        word in (item.title + item.summary)
+        for item in snap.news
+        for word in ("中央经济工作会议", "政治局", "国常会", "降准", "降息", "稳增长")
+    )
+    if policy_hit:
+        judgement.append("政策仍是当前最确定的支撑")
+    if us_avg is not None and us_avg <= -2:
+        judgement.append("海外风险偏好的修复需要时间")
+    if ten_year and (ten_year.change() or 0) > 0:
+        judgement.append("长端利率上行对高估值资产形成压制")
+    if oil and (oil.change_pct or 0) <= -3:
+        judgement.append("油价快速回落有助于缓解输入型通胀")
+    if cn_avg is not None and abs(cn_avg) < 0.3 and gainers:
+        judgement.append("指数级别机会有限，短期更像结构性行情")
+    if judgement:
+        sentences.append("综合看，" + "；".join(judgement[:3]) + "。")
+
+    # 4. 风险点
+    risks: List[str] = []
+    if us_avg is not None and us_avg <= -2:
+        risks.append("海外市场继续走弱")
+    if gainers:
+        names = "、".join(s.name for s in gainers[:2])
+        risks.append(f"{names}等强势方向连涨后的获利回吐")
+    if ten_year and (ten_year.change() or 0) > 0:
+        risks.append("美债利率继续上行")
+    if risks:
+        sentences.append("需要留意的风险是" + "、".join(risks[:2]) + "。")
+
+    return "".join(sentences) or "今天信息不足，暂不给出方向性判断，建议以官方数据为准。"
 
 
 def _sector_line(snap: Snapshot) -> str:
@@ -178,7 +248,8 @@ def _summarize_with_llm(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         '{"headline": "40字以内的一句话总览", '
         '"key_points": ["3到5条核心要点，每条60字以内"], '
         '"market_read": "2到3句话的解读，说明风险偏好、利率汇率、大宗商品、板块轮动四条线索", '
-        '"watch_today": ["1到3条今日需要关注的事项，没有确切日程时写需要留意的方向"]}'
+        '"watch_today": ["1到3条今日需要关注的事项，没有确切日程时写需要留意的方向"], '
+        '"conclusion": "3到4句话的总结：先讲盘面与结构，再讲外部变量，最后给出一个判断和一个风险点"}'
     )
     payload = {
         "model": model,
@@ -201,12 +272,14 @@ def _summarize_with_llm(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         raise ValueError("大模型未返回 headline")
     points = [str(x).strip() for x in data.get("key_points", []) if str(x).strip()]
     watch = [str(x).strip() for x in data.get("watch_today", []) if str(x).strip()]
+    conclusion = str(data.get("conclusion", "")).strip()
+    fallback = _summarize_with_rules(snap, cfg)
     return Briefing(
         headline=headline,
-        key_points=points[:5] or _summarize_with_rules(snap, cfg).key_points,
-        market_read=str(data.get("market_read", "")).strip()
-        or _summarize_with_rules(snap, cfg).market_read,
+        key_points=points[:6] or fallback.key_points,
+        market_read=str(data.get("market_read", "")).strip() or fallback.market_read,
         watch_today=watch[:3] or list(cfg.get("watch_today") or []),
+        conclusion=conclusion or fallback.conclusion,
         generated_by="llm",
     )
 

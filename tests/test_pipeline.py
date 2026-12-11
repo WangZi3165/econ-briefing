@@ -192,6 +192,8 @@ class TestSummarize(BaseCase):
         self.assertIn("美股", briefing.headline)
         self.assertGreaterEqual(len(briefing.key_points), 3)
         self.assertGreater(len(briefing.market_read), 30)
+        self.assertGreater(len(briefing.conclusion), 30)
+        self.assertIn("综合看", briefing.conclusion)
         self.assertTrue(briefing.watch_today)
 
     def test_llm_failure_falls_back(self):
