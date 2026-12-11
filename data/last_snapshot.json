@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:36:53.258338+08:00",
+  "generated_at": "2026-12-11T20:58:54.160286+08:00",
   "quotes": [
     {
       "group": "A股与港股",
@@ -60,58 +60,102 @@
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6837,
+      "value": 6.684,
       "change_pct": 0.01,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0821,
-      "change_pct": 0.53,
+      "value": 1.0828,
+      "change_pct": 0.59,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.1885,
+      "value": 161.186,
       "change_pct": -0.28,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.19,
-      "change_pct": -0.46,
+      "value": 105.12,
+      "change_pct": -0.53,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 77.39,
-      "change_pct": -5.52,
+      "value": 77.71,
+      "change_pct": -5.13,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3750.5,
-      "change_pct": 0.13,
+      "value": 3744.4,
+      "change_pct": -0.04,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 44.255,
-      "change_pct": -0.15,
+      "value": 44.075,
+      "change_pct": -0.56,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.5385,
-      "change_pct": -0.24,
+      "value": 5.524,
+      "change_pct": -0.5,
       "decimals": 3
+    }
+  ],
+  "sectors": [
+    {
+      "name": "其他养殖",
+      "change_pct": 8.46,
+      "net_inflow_yi": 0.95468432,
+      "kind": "领涨"
+    },
+    {
+      "name": "院线",
+      "change_pct": 5.14,
+      "net_inflow_yi": 0.88341133,
+      "kind": "领涨"
+    },
+    {
+      "name": "人工景区",
+      "change_pct": 4.76,
+      "net_inflow_yi": 0.70367004,
+      "kind": "领涨"
+    },
+    {
+      "name": "清洁小家电",
+      "change_pct": 4.73,
+      "net_inflow_yi": -8.39019936,
+      "kind": "领涨"
+    },
+    {
+      "name": "白银",
+      "change_pct": -5.57,
+      "net_inflow_yi": -1.27319792,
+      "kind": "领跌"
+    },
+    {
+      "name": "集成电路制造",
+      "change_pct": -4.87,
+      "net_inflow_yi": -13.42337952,
+      "kind": "领跌"
+    },
+    {
+      "name": "贵金属",
+      "change_pct": -4.32,
+      "net_inflow_yi": -7.93739376,
+      "kind": "领跌"
     }
   ],
   "china": [
@@ -156,8 +200,51 @@
       "change_unit": "pp"
     }
   ],
-  "us": [],
+  "us": [
+    {
+      "label": "美国10年期国债收益率",
+      "value": 4.93,
+      "unit": "%",
+      "period": "2026-12-10",
+      "prev_value": 4.92,
+      "source": "美国财政部",
+      "decimals": 2,
+      "change_unit": "bp"
+    }
+  ],
   "news": [
+    {
+      "title": "沪深北交易所集体发布！事关房企融资 新增发债资金可投住宅项目",
+      "summary": "12月11日，上海证券交易所、深圳证券交易所、北京证券交易所发布《关于房地产企业发行公司债券有关事项的通知》（以下简称《通知》）。新规明确，住宅房地产开发企业新增发行债券募集资金可用于建设、收购住宅项目等，不再局限于偿还存量债券。",
+      "url": "https://finance.eastmoney.com/a/202612113953758653.html",
+      "time": "2026-12-11 20:57:53",
+      "source": "券商中国",
+      "tag": "中国"
+    },
+    {
+      "title": "美银策略师建议待美联储转向降息、资金大幅流出股市后再买入风险资产",
+      "summary": "美国银行的Michael Hartnett表示，投资者应等到政策制定者转向降息、股市出现大规模资金外流后，才买入风险较高的资产。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfi4893432.shtml",
+      "time": "2026-12-11 20:39:51",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局",
+      "summary": "21世纪经济报道 记者 崔文静 12月9日至10日，中央经济工作会议在北京举行，部署2027年经济工作。会议在“统筹发展和安全”项下提出“完善资本市场稳市机制...",
+      "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfm6283861.shtml",
+      "time": "2026-12-11 20:30:08",
+      "source": "21世纪经济报道",
+      "tag": "中国"
+    },
+    {
+      "title": "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkJjZEhXY3hFMS0wMWZtMkRjM1hmU3RvQ1B0QWVNb1NJc0FheGhpNGZDZU1OLWNyY1huU1BTR29tdF9xLXBuTFJQTF9iTHdCYUR0UW5zM2N6NlBlRnJLN2RjMDk5MmtqTWI1SGtub3Q0RHVWakNKbmo2NXMxOU8xR3YybDJtUWFYUm9PUg?oc=5",
+      "time": "2026-12-11 20:29:00",
+      "source": "21财经",
+      "tag": "中国"
+    },
     {
       "title": "中国证监会严肃查处晶华微财务造假案件 依法启动退市程序",
       "summary": "【中国证监会严肃查处晶华微财务造假案件】近日，中国证监会对杭州晶华微电子股份有限公司（简称晶华微）财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。晶华微涉嫌触及重大违法强制退市情形，上交所将依法启动退市程序。",
@@ -183,27 +270,11 @@
       "tag": "中国"
     },
     {
-      "title": "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56bHlpRWlEdWRwSmdULVJ6dkgzS3Nfa0tjQ01LOWk2d2s5WGl6UldnVlZ0ekVRYmMyZlNqQW55a1Vhc2xwbUxRcGJqTkc1RElETDJuOFRuSTMyaW1QLV9GZw?oc=5",
-      "time": "2026-12-11 19:53:41",
-      "source": "ThePaper.cn",
-      "tag": "中国"
-    },
-    {
       "title": "央行：稳步推进人民币国际化，提升人民币计价、支付、投融资、储备等国际货币功能",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vTVdPSHB0WFp1UFNveDZwTDItZS13aE9BSDhjLWNteGdJTWlXYm9zRTUtcE00VklXeUFvU2cteVZnODIxSzdBekJ1cXpiMmF1Q29VZ0NFVHhDbTJSYXdETw?oc=5",
       "time": "2026-12-11 19:35:14",
       "source": "证券之星",
-      "tag": "中国"
-    },
-    {
-      "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
-      "time": "2026-12-11 19:33:14",
-      "source": "凤凰网",
       "tag": "中国"
     },
     {
@@ -223,7 +294,33 @@
       "tag": "中国"
     }
   ],
+  "people": [
+    {
+      "title": "黄仁勋承诺将通过加强有关的监管措施 来防止芯片流入中国 中方回应",
+      "summary": "【黄仁勋承诺收紧AI芯片管控 外交部回应】外交部发言人毛宁主持例行记者会。有记者提问，英伟达首席执行官黄仁勋承诺，将通过加强有关的监管措施，包括保留人工智能计算系统的所有权、要求披露最终用户等措施，来防止芯片流入中国，请问中方对这些新措施有何评论？是否会影响中国AI产业发展速度？毛宁表示，关于美国输华芯片的问题，中方的立场是一贯的，中国科技的发展靠的是自主创新和开放合作。",
+      "url": "https://finance.eastmoney.com/a/202612113953431660.html",
+      "time": "2026-12-11 15:29:04",
+      "source": "中国新闻社",
+      "tag": ""
+    },
+    {
+      "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91QUFQaF90ODN1OUJyXzBMQUFqeW9ST0otZHdtbF9kb2Z5RmNRTTVvTjFHTFdWaHdLZmhickZHSFVVM2c2aXZZM09wYTVyM1hmdW0wYXdvc2tiZGxLQTZMNA?oc=5",
+      "time": "2026-12-11 13:34:31",
+      "source": "ThePaper.cn",
+      "tag": "美国"
+    },
+    {
+      "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5",
+      "time": "2026-12-11 12:02:51",
+      "source": "证券之星",
+      "tag": "美国"
+    }
+  ],
   "warnings": [
-    "海外宏观：美国10年期国债收益率、美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
   ]
 }
