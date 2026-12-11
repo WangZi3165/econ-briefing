@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:10:37.738029+08:00",
+  "generated_at": "2026-12-11T20:36:53.258338+08:00",
   "quotes": [
     {
       "group": "A股与港股",
@@ -60,57 +60,57 @@
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6826,
-      "change_pct": -0.01,
+      "value": 6.6837,
+      "change_pct": 0.01,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0826,
-      "change_pct": 0.58,
+      "value": 1.0821,
+      "change_pct": 0.53,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.1815,
-      "change_pct": -0.29,
+      "value": 161.1885,
+      "change_pct": -0.28,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.14,
-      "change_pct": -0.51,
+      "value": 105.19,
+      "change_pct": -0.46,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 77.24,
-      "change_pct": -5.7,
+      "value": 77.39,
+      "change_pct": -5.52,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3756.8,
-      "change_pct": 0.29,
+      "value": 3750.5,
+      "change_pct": 0.13,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 44.44,
-      "change_pct": 0.26,
+      "value": 44.255,
+      "change_pct": -0.15,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.553,
-      "change_pct": 0.02,
+      "value": 5.5385,
+      "change_pct": -0.24,
       "decimals": 3
     }
   ],
@@ -159,6 +159,14 @@
   "us": [],
   "news": [
     {
+      "title": "中国证监会严肃查处晶华微财务造假案件 依法启动退市程序",
+      "summary": "【中国证监会严肃查处晶华微财务造假案件】近日，中国证监会对杭州晶华微电子股份有限公司（简称晶华微）财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。晶华微涉嫌触及重大违法强制退市情形，上交所将依法启动退市程序。",
+      "url": "https://finance.eastmoney.com/a/202612113953714176.html",
+      "time": "2026-12-11 20:23:37",
+      "source": "证监会网站",
+      "tag": "中国"
+    },
+    {
       "title": "证监会出手！实控人、原实控人双双被立案！",
       "summary": "来源：资本秘闻 涉嫌信披违法违规，天普股份（605255）实控人杨龚轶凡等遭证监会立案。 12月11日晚间，天普股份披露公告称，公司实际控制人、董事长杨龚轶凡...",
       "url": "https://finance.sina.com.cn/stock/s/2026-12-11/doc-inkcunfm6266066.shtml",
@@ -191,6 +199,14 @@
       "tag": "中国"
     },
     {
+      "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
+      "time": "2026-12-11 19:33:14",
+      "source": "凤凰网",
+      "tag": "中国"
+    },
+    {
       "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行",
       "summary": "【央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护货币、债券、股票、外汇等金融市场稳定运行】中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神。会议强调，坚持稳中求进工作总基调，完整准确全面贯彻新发展理念，实施适度宽松的货币政策，把实施扩大内需战略和就业优先战略摆在突出位置，主动适应引领新一轮科技革命和产业革命，畅通经济循环，持续防范化解重点领域金融风险，为经济稳定增长、高质量发展和金融市场平稳运行营造良好的货币金融环境。",
       "url": "https://finance.eastmoney.com/a/202612113953658419.html",
@@ -204,22 +220,6 @@
       "url": "https://finance.sina.com.cn/china/2026-12-11/doc-inkcunfe5833310.shtml",
       "time": "2026-12-11 19:28:53",
       "source": "央行",
-      "tag": "中国"
-    },
-    {
-      "title": "日本央行据悉认为12月加息后仍具备进一步加息的条件",
-      "summary": "据知情人士透露，日本央行认为，金融条件可能允许其在下周预期的加息之后继续提高利率。 知情人士表示，日本央行官员认为金融条件依然宽松...",
-      "url": "https://finance.sina.com.cn/world/2026-12-11/doc-inkcufxp6349782.shtml",
-      "time": "2026-12-11 19:06:45",
-      "source": "环球市场播报",
-      "tag": "中国"
-    },
-    {
-      "title": "下周前瞻：美国主办G20峰会；日本央行议息",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PSm1WUS0tbEhwclp3R3JMNl9sdmUwMVl5bUFIWjlkZ0pTN20tMlRiNVEtQ29RbXc2UWhQR1FLcjNoUHJEZy1lTW9ET2RzNl9vZkJseUYtVWtEODVKb2NB?oc=5",
-      "time": "2026-12-11 19:02:00",
-      "source": "财新",
       "tag": "中国"
     }
   ],
