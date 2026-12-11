@@ -49,6 +49,9 @@ def _summarize_with_rules(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         points.append("A股/港股：" + _quote_line(cn_group))
     if us_group:
         points.append("隔夜美股：" + _quote_line(us_group))
+    sector_line = _sector_line(snap)
+    if sector_line:
+        points.append("行业板块：" + sector_line)
     fx = _pick(snap, "人民币")
     dxy = _pick(snap, "美元指数")
     oil = _pick(snap, "原油")
@@ -65,8 +68,6 @@ def _summarize_with_rules(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
     us_line = _indicator_line(snap.us)
     if us_line:
         points.append("海外宏观：" + us_line)
-    if snap.news:
-        points.append("要闻：" + snap.news[0].title)
 
     # 市场解读
     read = _market_read(snap, spx, sse)
@@ -78,10 +79,21 @@ def _summarize_with_rules(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         ]
     return Briefing(
         headline=headline.strip("；"),
-        key_points=points[:5],
+        key_points=points[:6],
         market_read=read,
         watch_today=watch,
     )
+
+
+def _sector_line(snap: Snapshot) -> str:
+    gainers = [s for s in snap.sectors if s.kind == "领涨"][:3]
+    losers = [s for s in snap.sectors if s.kind == "领跌"][:2]
+    seg = []
+    if gainers:
+        seg.append("领涨 " + "、".join(f"{s.name} {s.fmt_change()}" for s in gainers))
+    if losers:
+        seg.append("领跌 " + "、".join(f"{s.name} {s.fmt_change()}" for s in losers))
+    return "；".join(seg)
 
 
 def _market_read(snap: Snapshot, spx: Optional[Quote], sse: Optional[Quote]) -> str:
@@ -131,6 +143,14 @@ def _market_read(snap: Snapshot, spx: Optional[Quote], sse: Optional[Quote]) -> 
             tail += "金价走高说明避险需求仍在。"
         sentences.append("，".join(commodity_bits) + "。" + tail)
 
+    sector_up = [f"{s.name} {s.fmt_change()}" for s in snap.sectors if s.kind == "领涨"][:2]
+    sector_down = [f"{s.name} {s.fmt_change()}" for s in snap.sectors if s.kind == "领跌"][:1]
+    if sector_up:
+        text = "板块层面，" + "、".join(sector_up) + " 领涨"
+        if sector_down:
+            text += "，" + "、".join(sector_down) + " 领跌"
+        sentences.append(text + "，指数与板块内部分化明显。")
+
     return "".join(sentences) or "今日数据不足以形成有效判断，建议以官方发布为准。"
 
 
@@ -157,7 +177,7 @@ def _summarize_with_llm(snap: Snapshot, cfg: Dict[str, Any]) -> Briefing:
         "输出 JSON，字段如下：\n"
         '{"headline": "40字以内的一句话总览", '
         '"key_points": ["3到5条核心要点，每条60字以内"], '
-        '"market_read": "2到3句话的解读，说明风险偏好、利率汇率、大宗商品三条线索", '
+        '"market_read": "2到3句话的解读，说明风险偏好、利率汇率、大宗商品、板块轮动四条线索", '
         '"watch_today": ["1到3条今日需要关注的事项，没有确切日程时写需要留意的方向"]}'
     )
     payload = {
@@ -203,6 +223,16 @@ def _data_block(snap: Snapshot) -> str:
         lines.append(
             f"{group}：" + "；".join(f"{q.label} {q.fmt_value()} {q.fmt_change()}" for q in quotes)
         )
+    if snap.sectors:
+        gainers = "、".join(
+            f"{s.name} {s.fmt_change()}（主力{s.fmt_inflow()}）"
+            for s in snap.sectors
+            if s.kind == "领涨"
+        )
+        losers = "、".join(
+            f"{s.name} {s.fmt_change()}" for s in snap.sectors if s.kind == "领跌"
+        )
+        lines.append(f"【行业板块】领涨：{gainers}；领跌：{losers}")
     if snap.china:
         lines.append("【国内宏观】" + _indicator_line(snap.china))
     if snap.us:
@@ -211,6 +241,10 @@ def _data_block(snap: Snapshot) -> str:
         lines.append("【要闻】")
         for i, item in enumerate(snap.news, 1):
             lines.append(f"{i}. {item.title}（{item.source}）{item.summary[:80]}")
+    if snap.people:
+        lines.append("【大佬动态】")
+        for i, item in enumerate(snap.people, 1):
+            lines.append(f"{i}. {item.title}（{item.source}）")
     return "\n".join(lines)
 
 

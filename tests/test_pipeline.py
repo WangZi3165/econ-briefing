@@ -125,6 +125,25 @@ class TestCollect(BaseCase):
         # 其它指标没有替补源，仍然缺失
         self.assertLess(len(items), len(self.cfg["us_macro"]))
 
+    def test_sectors(self):
+        sectors = collect.fetch_sectors(self.cfg)
+        gainers = [s for s in sectors if s.kind == "领涨"]
+        losers = [s for s in sectors if s.kind == "领跌"]
+        self.assertEqual(len(gainers), 4)
+        self.assertEqual(len(losers), 3)
+        self.assertEqual(gainers[0].name, "其他养殖")
+        self.assertAlmostEqual(gainers[0].change_pct, 8.46, places=2)
+        self.assertAlmostEqual(gainers[0].net_inflow_yi or 0, 0.95, places=2)
+        self.assertTrue(all(s.change_pct < 0 for s in losers))
+
+    def test_people_news(self):
+        _, people = collect.fetch_news_bundle(self.cfg)
+        self.assertTrue(people)
+        self.assertLessEqual(len(people), 3)
+        keys = self.cfg["people_keywords"]
+        for item in people:
+            self.assertTrue(any(k in item.title + item.summary for k in keys))
+
     def test_news(self):
         news = collect.fetch_news(self.cfg)
         self.assertLessEqual(len(news), self.cfg["max_news"])
@@ -193,6 +212,8 @@ class TestRender(BaseCase):
         md = render.render_markdown(self.snap, self.briefing, "每日经济形势简报")
         self.assertIn("## 核心要点", md)
         self.assertIn("上证指数 3,629.10", md)
+        self.assertIn("## 行业板块", md)
+        self.assertIn("## 大佬动态", md)
         self.assertIn("不构成任何投资建议", md)
         self.assertNotIn("（）", md)
 
@@ -201,6 +222,8 @@ class TestRender(BaseCase):
         self.assertTrue(page.startswith("<!DOCTYPE html>"))
         self.assertIn("viewport", page)
         self.assertIn("上证指数", page)
+        self.assertIn("行业产业", page)
+        self.assertIn("大佬动态", page)
         self.assertIn("class=\"c down\"", page)  # 下跌用绿色
         self.assertNotIn("None", page)
         self.assertEqual(page.count("<table>"), page.count("</table>"))

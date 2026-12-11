@@ -17,7 +17,7 @@ from email.utils import parsedate_to_datetime
 from typing import Any, Dict, List, Optional
 
 from . import http
-from .model import Indicator, NewsItem, Quote, Snapshot
+from .model import Indicator, NewsItem, Quote, Sector, Snapshot
 
 CN_TZ = timezone(timedelta(hours=8))
 
@@ -44,6 +44,11 @@ SINA_NEWS_URL = (
 )
 GOOGLE_NEWS_URL = (
     "https://news.google.com/rss/search?q={query}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+)
+EM_SECTOR_URL = (
+    "https://push2.eastmoney.com/api/qt/clist/get"
+    "?pn=1&pz={pz}&po={po}&np=1&fltt=2&invt=2&fid=f3&fs=m:90+t:2+f:!50"
+    "&fields=f3,f12,f14,f62"
 )
 SINA_QUOTE_URL = "https://hq.sinajs.cn/list={symbols}"
 FRED_CSV_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={cosd}"
@@ -215,6 +220,54 @@ def _parse_sina_quote(group_name: str, item: Dict[str, Any], raw: str) -> Option
         change_pct=pct,
         decimals=int(item.get("decimals", 2)),
     )
+
+
+# --------------------------------------------------------------------------- #
+# 行业板块
+# --------------------------------------------------------------------------- #
+def fetch_sectors(cfg: Dict[str, Any]) -> List[Sector]:
+    conf = cfg.get("sectors") or {}
+    if conf.get("enabled") is False:
+        return []
+    top_n = int(conf.get("top", 4))
+    bottom_n = int(conf.get("bottom", 3))
+
+    out: List[Sector] = []
+    try:
+        out.extend(_sector_rows(po=1, pz=top_n + 2, kind="领涨"))
+    except Exception as exc:  # noqa: BLE001
+        http.log_detail(f"领涨板块获取失败: {exc}")
+    try:
+        out.extend(_sector_rows(po=0, pz=bottom_n + 2, kind="领跌"))
+    except Exception as exc:  # noqa: BLE001
+        http.log_detail(f"领跌板块获取失败: {exc}")
+
+    gainers = [s for s in out if s.kind == "领涨" and s.change_pct > 0][:top_n]
+    losers = [s for s in out if s.kind == "领跌" and s.change_pct < 0][:bottom_n]
+    if not gainers and not losers:
+        http.log_warning("行业板块数据获取失败", brief="行业产业：板块行情本期未取到")
+    return gainers + losers
+
+
+def _sector_rows(po: int, pz: int, kind: str) -> List[Sector]:
+    payload = http.get_json(EM_SECTOR_URL.format(pz=pz, po=po))
+    rows = ((payload or {}).get("data") or {}).get("diff") or []
+    sectors: List[Sector] = []
+    for row in rows:
+        name = row.get("f14")
+        pct = _num(row.get("f3"))
+        if not name or pct is None:
+            continue
+        inflow = _num(row.get("f62"))
+        sectors.append(
+            Sector(
+                name=str(name),
+                change_pct=float(pct),
+                net_inflow_yi=None if inflow is None else inflow / 1e8,
+                kind=kind,
+            )
+        )
+    return sectors
 
 
 # --------------------------------------------------------------------------- #
@@ -405,6 +458,11 @@ def _value_before(rows, target) -> Optional[float]:
 # 新闻
 # --------------------------------------------------------------------------- #
 def fetch_news(cfg: Dict[str, Any]) -> List[NewsItem]:
+    return fetch_news_bundle(cfg)[0]
+
+
+def fetch_news_bundle(cfg: Dict[str, Any]) -> Any:
+    """返回 (要闻列表, 大佬动态列表)。"""
     window = int(cfg.get("news_window_hours", 30))
     since = now_cn() - timedelta(hours=window)
     collected: List[NewsItem] = []
@@ -447,7 +505,36 @@ def fetch_news(cfg: Dict[str, Any]) -> List[NewsItem]:
         if item not in picked:
             picked.append(item)
     # 保持「中国 → 美国 → 全球 → 其它」的排序，比单纯按时间更贴近阅读重点
-    return picked[:limit]
+    return picked[:limit], _pick_people(deduped, cfg)
+
+
+BIZ_KEYWORDS = (
+    "美联储", "加息", "降息", "关税", "芯片", "算力", "AI", "财报", "回购",
+    "市值", "投资", "收购", "裁员", "上市", "通胀", "政策", "会议", "订单",
+    "产能", "股价", "减持", "增持",
+)
+
+
+def _pick_people(pool: List[NewsItem], cfg: Dict[str, Any]) -> List[NewsItem]:
+    """从所有新闻里挑出「大佬动态」：人名进标题且带商业语境的优先。"""
+    keywords = [k for k in (cfg.get("people_keywords") or []) if k]
+    if not keywords:
+        return []
+    limit = int(cfg.get("people_limit", 3))
+    scored: List[tuple] = []
+    for item in pool:
+        text = f"{item.title}{item.summary}"
+        hit = next((k for k in keywords if k in text), None)
+        if not hit:
+            continue
+        if hit in item.title:
+            score = 2 if any(word in item.title for word in BIZ_KEYWORDS) else 1
+        else:
+            score = 0
+        if score >= 1:
+            scored.append((score, item))
+    scored.sort(key=lambda pair: pair[0], reverse=True)
+    return [item for _, item in scored[:limit]]
 
 
 def _news_eastmoney(source: Dict[str, Any], since: datetime) -> List[NewsItem]:
@@ -577,11 +664,20 @@ def collect_all(cfg: Dict[str, Any], previous: Optional[Snapshot] = None) -> Sna
         snap.warnings.append("海外宏观沿用上次成功数据")
 
     try:
-        snap.news = fetch_news(cfg)
+        snap.sectors = fetch_sectors(cfg)
+    except Exception as exc:  # noqa: BLE001
+        snap.warnings.append(f"行业板块获取失败：{exc}")
+    if not snap.sectors and previous and previous.sectors:
+        snap.sectors = previous.sectors
+        snap.warnings.append("行业板块沿用上次成功数据")
+
+    try:
+        snap.news, snap.people = fetch_news_bundle(cfg)
     except Exception as exc:  # noqa: BLE001
         snap.warnings.append(f"新闻获取失败：{exc}")
     if not snap.news and previous and previous.news:
         snap.news = previous.news
+        snap.people = previous.people
         snap.warnings.append("新闻沿用上次成功数据")
 
     return snap

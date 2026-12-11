@@ -10,8 +10,17 @@ from typing import Any, Dict
 DEFAULT_CONFIG: Dict[str, Any] = {
     "title": "每日经济形势简报",
     "timezone": "Asia/Shanghai",
-    "max_news": 8,
+    "max_news": 10,
     "news_window_hours": 30,
+    # 行业板块（东方财富行业板块涨跌幅排行）
+    "sectors": {"enabled": True, "top": 4, "bottom": 3},
+    # 「大佬动态」：命中这些人名的新闻会单独成节
+    "people_limit": 3,
+    "people_keywords": [
+        "黄仁勋", "马斯克", "鲍威尔", "特朗普", "巴菲特", "库克", "奥特曼",
+        "雷军", "任正非", "马化腾", "张一鸣", "王传福", "董明珠", "刘强东",
+        "马云", "贝森特", "沃什", "孙正义", "梁文锋", "王兴",
+    ],
     # ---------------- 行情：东方财富 secid，免 Key ----------------
     "market_groups": [
         {

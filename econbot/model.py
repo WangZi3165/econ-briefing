@@ -63,6 +63,24 @@ class Indicator:
 
 
 @dataclass
+class Sector:
+    """行业板块表现。net_inflow_yi 为主力净流入，单位亿元。"""
+
+    name: str
+    change_pct: float
+    net_inflow_yi: Optional[float] = None
+    kind: str = "领涨"
+
+    def fmt_change(self) -> str:
+        return f"{self.change_pct:+.2f}%"
+
+    def fmt_inflow(self) -> str:
+        if self.net_inflow_yi is None:
+            return ""
+        return f"{self.net_inflow_yi:+.1f}亿"
+
+
+@dataclass
 class NewsItem:
     title: str
     summary: str = ""
@@ -78,9 +96,11 @@ class Snapshot:
 
     generated_at: datetime
     quotes: List[Quote] = field(default_factory=list)
+    sectors: List["Sector"] = field(default_factory=list)
     china: List[Indicator] = field(default_factory=list)
     us: List[Indicator] = field(default_factory=list)
     news: List[NewsItem] = field(default_factory=list)
+    people: List[NewsItem] = field(default_factory=list)
     warnings: List[str] = field(default_factory=list)
     demo: bool = False
 

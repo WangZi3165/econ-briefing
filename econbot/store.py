@@ -8,16 +8,18 @@ from dataclasses import asdict
 from datetime import datetime
 from typing import Any, Dict, Optional
 
-from .model import Indicator, NewsItem, Quote, Snapshot
+from .model import Indicator, NewsItem, Quote, Sector, Snapshot
 
 
 def snapshot_to_dict(snap: Snapshot) -> Dict[str, Any]:
     return {
         "generated_at": snap.generated_at.isoformat(),
         "quotes": [asdict(q) for q in snap.quotes],
+        "sectors": [asdict(s) for s in snap.sectors],
         "china": [asdict(i) for i in snap.china],
         "us": [asdict(i) for i in snap.us],
         "news": [asdict(n) for n in snap.news],
+        "people": [asdict(n) for n in snap.people],
         "warnings": list(snap.warnings),
     }
 
@@ -26,9 +28,11 @@ def snapshot_from_dict(data: Dict[str, Any]) -> Snapshot:
     return Snapshot(
         generated_at=datetime.fromisoformat(data["generated_at"]),
         quotes=[Quote(**q) for q in data.get("quotes", [])],
+        sectors=[Sector(**s) for s in data.get("sectors", [])],
         china=[Indicator(**i) for i in data.get("china", [])],
         us=[Indicator(**i) for i in data.get("us", [])],
         news=[NewsItem(**n) for n in data.get("news", [])],
+        people=[NewsItem(**n) for n in data.get("people", [])],
         warnings=list(data.get("warnings", [])),
     )
 

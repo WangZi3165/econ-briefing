@@ -6,7 +6,7 @@ import html
 from datetime import datetime
 from typing import List, Optional, Sequence, Tuple
 
-from .model import Briefing, Indicator, Snapshot
+from .model import Briefing, Indicator, Sector, Snapshot
 
 WEEKDAYS = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
 
@@ -137,6 +137,17 @@ def render_markdown(snap: Snapshot, briefing: Briefing, title: str) -> str:
         for q in quotes:
             lines.append(f"- {q.label} {q.fmt_value()}（{q.fmt_change()}）")
         lines.append("")
+    if snap.sectors:
+        lines.append("## 行业板块")
+        for kind in ("领涨", "领跌"):
+            group = [s for s in snap.sectors if s.kind == kind]
+            if not group:
+                continue
+            lines.append(f"### {kind}")
+            for sector in group:
+                inflow = f"（主力{sector.fmt_inflow()}）" if sector.fmt_inflow() else ""
+                lines.append(f"- {sector.name} {sector.fmt_change()}{inflow}")
+        lines.append("")
     if snap.china:
         lines.append("## 国内宏观")
         for item in snap.china:
@@ -151,6 +162,11 @@ def render_markdown(snap: Snapshot, briefing: Briefing, title: str) -> str:
         lines.append("## 要闻")
         for i, item in enumerate(snap.news, 1):
             lines.append(f"{i}. [{item.title}]({item.url}) — {item.source}")
+        lines.append("")
+    if snap.people:
+        lines.append("## 大佬动态")
+        for item in snap.people:
+            lines.append(f"- [{item.title}]({item.url}) — {item.source}")
         lines.append("")
     if briefing.watch_today:
         lines.append("## 今日关注")
@@ -225,6 +241,8 @@ def render_html(
             parts.append("</table>")
         parts.append("</section>")
 
+    if snap.sectors:
+        parts.append('<section><h2>行业产业</h2>' + _sector_table_html(snap.sectors) + "</section>")
     if snap.china:
         parts.append('<section><h2>国内宏观</h2>' + _macro_table_html(snap.china) + "</section>")
     if snap.us:
@@ -248,6 +266,18 @@ def render_html(
             parts.append("</li>")
         parts.append("</ol></section>")
 
+    if snap.people:
+        parts.append('<section><h2>大佬动态</h2><ol class="news">')
+        for item in snap.people:
+            link = (
+                f'<a href="{e(item.url)}" target="_blank" rel="noopener">{e(item.title)}</a>'
+                if item.url
+                else e(item.title)
+            )
+            meta = " · ".join(x for x in (item.source, _news_time(item.time)) if x)
+            parts.append(f'<li>{link}<span class="src">{e(meta)}</span></li>')
+        parts.append("</ol></section>")
+
     if briefing.watch_today:
         parts.append('<section><h2>今日关注</h2><ul>')
         for item in briefing.watch_today:
@@ -265,6 +295,27 @@ def render_html(
         parts.append(' · <a href="index.html">全部存档</a>')
     parts.append("</footer></main></body></html>")
     return "".join(parts)
+
+
+def _sector_table_html(sectors: List[Sector]) -> str:
+    rows: List[str] = []
+    for kind in ("领涨", "领跌"):
+        group = [s for s in sectors if s.kind == kind]
+        if not group:
+            continue
+        rows.append(
+            f'<tr><td colspan="3" style="color:var(--muted);font-size:13px;'
+            f'padding-top:10px">{html.escape(kind)}</td></tr>'
+        )
+        for sector in group:
+            rows.append(
+                "<tr>"
+                f"<td>{html.escape(sector.name)}</td>"
+                f'<td class="v">{html.escape(sector.fmt_inflow())}</td>'
+                f'<td class="c {_cls(sector.change_pct)}">{html.escape(sector.fmt_change())}</td>'
+                "</tr>"
+            )
+    return "<table>" + "".join(rows) + "</table>"
 
 
 def _macro_table_html(items: List[Indicator]) -> str:
@@ -328,6 +379,26 @@ def render_email_html(snap: Snapshot, briefing: Briefing, title: str, url: str =
                 )
         out.append("</table>")
 
+    if snap.sectors:
+        out.append(f'<div style="{s["h2"]}">行业产业</div>')
+        out.append('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+                   'style="border-collapse:collapse;font-size:15px;">')
+        for kind in ("领涨", "领跌"):
+            group = [x for x in snap.sectors if x.kind == kind]
+            if not group:
+                continue
+            out.append(f'<tr><td colspan="3" style="padding:10px 0 2px;color:#9aa1ad;'
+                       f'font-size:12px;">{e(kind)}</td></tr>')
+            for sector in group:
+                color = "#c8332f" if sector.change_pct > 0 else "#1f8a5c"
+                out.append(
+                    f'<tr><td style="{s["td"]}">{e(sector.name)}</td>'
+                    f'<td style="{s["tdnum"]}">{e(sector.fmt_inflow())}</td>'
+                    f'<td style="{s["tdnum"]}color:{color};width:80px;">'
+                    f"{e(sector.fmt_change())}</td></tr>"
+                )
+        out.append("</table>")
+
     for label, items in (("国内宏观", snap.china), ("海外宏观", snap.us)):
         if not items:
             continue
@@ -358,6 +429,18 @@ def render_email_html(snap: Snapshot, briefing: Briefing, title: str, url: str =
             out.append(f'<p style="margin:10px 0 2px;font-weight:600;">{i}. {title_html}</p>')
             meta = " · ".join(x for x in (item.source, _news_time(item.time)) if x)
             out.append(f'<p style="margin:0;color:#9aa1ad;font-size:12px;">{e(meta)}</p>')
+
+    if snap.people:
+        out.append(f'<div style="{s["h2"]}">大佬动态</div>')
+        for item in snap.people:
+            title_html = (
+                f'<a href="{e(item.url)}" style="color:#16181d;text-decoration:none;">'
+                f"{e(item.title)}</a>"
+                if item.url
+                else e(item.title)
+            )
+            out.append(f'<p style="margin:10px 0 2px;font-weight:600;">{title_html}</p>')
+            out.append(f'<p style="margin:0;color:#9aa1ad;font-size:12px;">{e(item.source)}</p>')
 
     if briefing.watch_today:
         out.append(f'<div style="{s["h2"]}">今日关注</div><ul style="margin:0;padding-left:20px;">')
@@ -395,6 +478,12 @@ def render_webhook(snap: Snapshot, briefing: Briefing, title: str, url: str = ""
             arrow = "🔴" if (q.change_pct or 0) > 0 else "🟢" if (q.change_pct or 0) < 0 else "⚪"
             lines.append(f"> {arrow} {q.label} {q.fmt_value()} {q.fmt_change()}")
     lines.append("")
+    if snap.sectors:
+        lines.append("**行业板块**")
+        for sector in snap.sectors:
+            inflow = f" 主力{sector.fmt_inflow()}" if sector.fmt_inflow() else ""
+            lines.append(f"- {sector.kind} {sector.name} {sector.fmt_change()}{inflow}")
+        lines.append("")
     if snap.china:
         lines.append("**国内宏观**")
         for item in snap.china:
@@ -409,6 +498,11 @@ def render_webhook(snap: Snapshot, briefing: Briefing, title: str, url: str = ""
         lines.append("**要闻**")
         for i, item in enumerate(snap.news[:5], 1):
             lines.append(f"{i}. [{item.title}]({item.url})" if item.url else f"{i}. {item.title}")
+        lines.append("")
+    if snap.people:
+        lines.append("**大佬动态**")
+        for item in snap.people:
+            lines.append(f"- [{item.title}]({item.url})" if item.url else f"- {item.title}")
         lines.append("")
     if url:
         lines.append(f"[查看完整简报]({url})")

@@ -2,8 +2,12 @@
   "_readme": "改这个文件就能调整简报内容：market_groups 是行情分组，china_macro 是国内指标，us_macro 是海外指标，news_sources 是新闻源，watch_today 是你自己加的『今日关注』。改完保存即可，下一次运行生效。",
 
   "title": "每日经济形势简报",
-  "max_news": 8,
+  "max_news": 10,
   "news_window_hours": 30,
+
+  "sectors": {"enabled": true, "top": 4, "bottom": 3},
+  "people_limit": 3,
+  "people_keywords": ["黄仁勋", "马斯克", "鲍威尔", "特朗普", "巴菲特", "库克", "奥特曼", "雷军", "任正非", "马化腾", "张一鸣", "王传福", "董明珠", "刘强东", "马云", "贝森特", "沃什", "孙正义", "梁文锋", "王兴"],
 
   "market_groups": [
     {
