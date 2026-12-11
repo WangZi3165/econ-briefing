@@ -1,0 +1,14 @@
+# 本地预览产物（网页/邮件/群里发的都是这些，仓库里不需要）
+output/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/
+
+# 本地私密配置
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db

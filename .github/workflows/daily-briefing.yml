@@ -1,0 +1,85 @@
+name: 每日经济形势简报
+
+on:
+  schedule:
+    # UTC 23:30 = 北京时间次日 07:30（GitHub 的定时任务可能有 5~20 分钟延迟）
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      selftest:
+        description: "只做数据源自检，不生成、不推送简报"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 数据源自检
+        if: github.event.inputs.selftest == 'true'
+        env:
+          TZ: Asia/Shanghai
+        run: python main.py --selftest
+
+      - name: 生成并推送简报
+        if: github.event.inputs.selftest != 'true'
+        env:
+          TZ: Asia/Shanghai
+          PAGES_URL: ${{ vars.PAGES_URL }}
+          # ---- 邮件 ----
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          # ---- 群机器人（有哪个发哪个）----
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+          # ---- 大模型（可选，不填就用规则模板）----
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+        run: python main.py --publish
+
+      - name: 保留本次输出（排查问题用）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: briefing-${{ github.run_number }}
+          path: output/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: 提交网页存档
+        if: github.event.inputs.selftest != 'true'
+        run: |
+          mkdir -p docs data
+          git config user.name "econ-bot"
+          git config user.email "econ-bot@users.noreply.github.com"
+          git add docs data
+          if git diff --cached --quiet; then
+            echo "本次没有文件变化，跳过提交"
+          else
+            git commit -m "briefing: $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+            git push
+          fi
