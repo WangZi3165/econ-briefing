@@ -47,6 +47,11 @@ GOOGLE_NEWS_URL = (
 )
 SINA_QUOTE_URL = "https://hq.sinajs.cn/list={symbols}"
 FRED_CSV_URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}&cosd={cosd}"
+TREASURY_URL = (
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+    "daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
+    "&field_tdr_date_value={year}&page&_format=csv"
+)
 
 
 def now_cn() -> datetime:
@@ -259,9 +264,15 @@ def fetch_us_macro(cfg: Dict[str, Any]) -> List[Indicator]:
     out: List[Indicator] = []
     failed: List[str] = []
     cosd = (now_cn() - timedelta(days=800)).strftime("%Y-%m-%d")
+    fred_down = False
     for item in cfg.get("us_macro", []):
         try:
-            text = http.get_text(FRED_CSV_URL.format(series=item["series"], cosd=cosd))
+            if fred_down:
+                # FRED 一旦判定不通就不再逐个重试，省下几十秒
+                raise http.HttpError("FRED 判定不可用，跳过")
+            text = http.get_text(
+                FRED_CSV_URL.format(series=item["series"], cosd=cosd), timeout=20
+            )
             rows = _parse_fred_csv(text)
             if len(rows) < 2:
                 raise http.HttpError(f"FRED {item['series']} 数据不足")
@@ -294,14 +305,73 @@ def fetch_us_macro(cfg: Dict[str, Any]) -> List[Indicator]:
                 )
             )
         except Exception as exc:  # noqa: BLE001
-            failed.append(item["label"])
             http.log_detail(f"海外指标 {item['label']} 获取失败: {exc}")
+            fallback = _fallback_us_indicator(item)
+            if fallback is not None:
+                out.append(fallback)
+            else:
+                failed.append(item["label"])
+                fred_down = True
     if failed:
         http.log_warning(
             f"海外宏观 {len(failed)} 项获取失败: {'、'.join(failed)}",
             brief=f"海外宏观：{'、'.join(failed)} 本期未取到（FRED 数据源不可达）",
         )
     return out
+
+
+def _fallback_us_indicator(item: Dict[str, Any]) -> Optional[Indicator]:
+    """FRED 不通时的替补：美国财政部官方收益率曲线。"""
+    if item.get("fallback") != "treasury":
+        return None
+    try:
+        rows = _treasury_rows()
+    except Exception as exc:  # noqa: BLE001
+        http.log_detail(f"财政部数据也不可用: {exc}")
+        return None
+    if len(rows) < 2:
+        return None
+    (date, curve), (prev_date, prev_curve) = rows[0], rows[1]
+    tenor = item.get("tenor", "10 Yr")
+    if tenor not in curve:
+        return None
+    return Indicator(
+        label=item["label"],
+        value=curve[tenor],
+        unit=item.get("unit", "%"),
+        period=date.strftime("%Y-%m-%d"),
+        prev_value=prev_curve.get(tenor),
+        source="美国财政部",
+        decimals=int(item.get("decimals", 2)),
+        change_unit=item.get("change_unit", "bp"),
+    )
+
+
+def _treasury_rows():
+    """返回 [(date, {"10 Yr": 4.93, ...}), ...]，按日期从新到旧。"""
+    year = now_cn().year
+    text = http.get_text(TREASURY_URL.format(year=year), timeout=25)
+    reader = csv.reader(io.StringIO(text))
+    header = [cell.strip() for cell in next(reader)]
+    rows = []
+    for row in reader:
+        if not row:
+            continue
+        try:
+            date = datetime.strptime(row[0].strip(), "%m/%d/%Y").date()
+        except ValueError:
+            continue
+        curve = {}
+        for i, name in enumerate(header):
+            if i == 0 or i >= len(row) or not name.endswith("Yr"):
+                continue
+            value = _num(row[i])
+            if value is not None:
+                curve[name] = float(value)
+        if curve:
+            rows.append((date, curve))
+    rows.sort(key=lambda item: item[0], reverse=True)
+    return rows
 
 
 def _parse_fred_csv(text: str):

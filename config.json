@@ -52,7 +52,7 @@
   ],
 
   "us_macro": [
-    {"label": "美国10年期国债收益率", "series": "DGS10", "transform": "level", "unit": "%", "decimals": 2, "change_unit": "bp"},
+    {"label": "美国10年期国债收益率", "series": "DGS10", "transform": "level", "unit": "%", "decimals": 2, "change_unit": "bp", "fallback": "treasury", "tenor": "10 Yr"},
     {"label": "美国CPI 同比", "series": "CPIAUCSL", "transform": "yoy", "unit": "%", "decimals": 1, "change_unit": "pp"},
     {"label": "美国失业率", "series": "UNRATE", "transform": "level", "unit": "%", "decimals": 1, "change_unit": "pp"},
     {"label": "美国新增非农", "series": "PAYEMS", "transform": "diff", "divisor": 10, "unit": "万", "decimals": 1, "change_unit": ""},

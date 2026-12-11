@@ -101,6 +101,8 @@ DEFAULT_CONFIG: Dict[str, Any] = {
             "unit": "%",
             "decimals": 2,
             "change_unit": "bp",
+            "fallback": "treasury",
+            "tenor": "10 Yr",
         },
         {
             "label": "美国CPI 同比",

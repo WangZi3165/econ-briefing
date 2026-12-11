@@ -104,6 +104,27 @@ class TestCollect(BaseCase):
         payroll = next(i for i in items if "非农" in i.label)
         self.assertAlmostEqual(payroll.value, 10.0, places=1)
 
+    def test_us_macro_treasury_fallback(self):
+        """FRED 不通时，10 年期国债收益率改用美国财政部数据。"""
+
+        class NoFred(http.Transport):
+            def get_text(self, url, timeout=12, headers=None, encoding=None):
+                if "fredgraph.csv" in url:
+                    raise RuntimeError("blocked")
+                return FixtureTransport(FIXTURE).get_text(
+                    url, timeout=timeout, headers=headers, encoding=encoding
+                )
+
+        http.set_transport(NoFred())
+        items = collect.fetch_us_macro(self.cfg)
+        ten = next(i for i in items if "10年" in i.label)
+        self.assertEqual(ten.source, "美国财政部")
+        self.assertAlmostEqual(ten.value, 4.93, places=2)
+        self.assertAlmostEqual((ten.change() or 0) * 100, 1, places=0)
+        self.assertEqual(ten.period, "2026-12-10")
+        # 其它指标没有替补源，仍然缺失
+        self.assertLess(len(items), len(self.cfg["us_macro"]))
+
     def test_news(self):
         news = collect.fetch_news(self.cfg)
         self.assertLessEqual(len(news), self.cfg["max_news"])
