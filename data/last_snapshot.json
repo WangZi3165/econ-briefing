@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-11T21:18:30.409121+08:00",
+  "generated_at": "2026-12-12T09:23:00.115042+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3629.0979,
-      "change_pct": -0.6463670595277304,
+      "value": 3629.1,
+      "change_pct": -0.65,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10684.357,
-      "change_pct": -1.0258635862567367,
+      "value": 10684.36,
+      "change_pct": -1.03,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2316.958,
-      "change_pct": -0.9554530846502152,
+      "value": 2316.96,
+      "change_pct": -0.96,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3989.7512,
-      "change_pct": -0.6770488609025738,
+      "value": 3989.75,
+      "change_pct": -0.68,
       "decimals": 2
     },
     {
@@ -39,78 +39,78 @@
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7046.5698,
-      "change_pct": -2.91,
+      "value": 7066.17,
+      "change_pct": 0.28,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 49148.5898,
-      "change_pct": -3.13,
+      "value": 48993.88,
+      "change_pct": -0.31,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 23334.3391,
-      "change_pct": -3.03,
+      "value": 23587.96,
+      "change_pct": 1.09,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6837,
-      "change_pct": 0.019454088351489318,
+      "value": 6.6856,
+      "change_pct": 0.03,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0816,
-      "change_pct": 0.5111049158999847,
+      "value": 1.0784,
+      "change_pct": 0.19,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.21,
-      "change_pct": -0.2475094362972663,
+      "value": 161.383,
+      "change_pct": -0.16,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.2267,
-      "change_pct": -0.4261097495197763,
+      "value": 105.49,
+      "change_pct": -0.18,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 77.842,
-      "change_pct": -4.966426565742887,
+      "value": 76.95,
+      "change_pct": -6.06,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3747.994,
-      "change_pct": 0.05857226760639378,
+      "value": 3753.4,
+      "change_pct": 0.2,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 44.108,
-      "change_pct": -0.4850754687182768,
+      "value": 43.885,
+      "change_pct": -0.99,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.53674,
-      "change_pct": -0.2748559077809909,
+      "value": 5.4885,
+      "change_pct": -1.14,
       "decimals": 3
     }
   ],
@@ -203,10 +203,10 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 4.93,
+      "value": 4.88,
       "unit": "%",
-      "period": "2026-12-10",
-      "prev_value": 4.92,
+      "period": "2026-12-11",
+      "prev_value": 4.93,
       "source": "美国财政部",
       "decimals": 2,
       "change_unit": "bp"
@@ -214,11 +214,67 @@
   ],
   "news": [
     {
-      "title": "股市遭遇抛售，资金涌入避险，美债收益率下行",
-      "summary": "人工智能相关股票的抛售从华尔街蔓延至全球市场，投资者转而买入美债避险，周五美国国债收益率走低，10 年期美债收益率创下两周以来新低。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunez3358606.shtml",
-      "time": "2026-12-11 21:11:45",
-      "source": "环球市场播报",
+      "title": "央行：支持中央汇金公司发挥“类平准基金”功能 坚定维护金融市场稳定运行",
+      "summary": "中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。中国人民银行各党委成员出席会议。",
+      "url": "https://finance.eastmoney.com/a/202612123954140978.html",
+      "time": "2026-12-12 08:19:05",
+      "source": "券商中国",
+      "tag": "中国"
+    },
+    {
+      "title": "11月湖南CPI同比上涨0.6% 交通通信领涨，食品价格回落",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1abnJpckhIUG5oaTJlUThaMmpjSy00Nk00alhGTmphcnZxWENUOVBpQTlkb0tKV0U0S3h2Z3hDQ21EZ2xwQXM5UGtxWW1EMzFNYVFrYjJlOE5ZZHp6Mmdn?oc=5",
+      "time": "2026-12-12 07:31:33",
+      "source": "华声在线",
+      "tag": "中国"
+    },
+    {
+      "title": "商务部：培育激发内需潜力 推动消费扩容提质",
+      "summary": "● 本报记者 熊彦莎 12月11日，商务部党组书记、部长王文涛主持召开党组会议，传达学习中央经济工作会议精神，研究部署贯彻落实工作。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvpsx5971775.shtml",
+      "time": "2026-12-12 07:21:49",
+      "source": "中国证券报",
+      "tag": "中国"
+    },
+    {
+      "title": "财务造假！这只A股将被*ST！如何赔付投资者？",
+      "summary": "又见中介机构先行赔付！12月11日晚间，科创板股票晶华微收到浙江证监局《行政处罚事先告知书》，公司因IPO发行文件造假等，可能被重大违法强制退市。公司股票将于12月14日停牌一天，12月15日起复牌并被实施退市风险警示，A股简称变更为“*ST晶华”。截至12月11日收盘，晶华微股价14.29元/股，总市值17.28亿元。截至11月30日，股东总人数8273人。",
+      "url": "https://finance.eastmoney.com/a/202612123953965744.html",
+      "time": "2026-12-12 07:19:00",
+      "source": "券商中国",
+      "tag": "中国"
+    },
+    {
+      "title": "何立峰在全国金融系统工作会议上强调 健全用好稳市机制 促进资本市场平稳运行",
+      "summary": "● 新华社北京12月11日电 全国金融系统工作会议12月11日在京召开。中共中央政治局委员、中央金融委员会办公室主任何立峰出席会议并讲话。",
+      "url": "https://finance.sina.com.cn/china/2026-12-12/doc-inkcvpsx5966849.shtml",
+      "time": "2026-12-12 07:14:59",
+      "source": "中国证券报",
+      "tag": "中国"
+    },
+    {
+      "title": "中央定调：制定居民增收措施，“国补”不会停",
+      "summary": "2026年中央经济工作会议12月9日至10日在北京举行。在对明年经济工作的部署安排中，培育和激发内需潜力再度被放在首位。",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvpsp3003532.shtml",
+      "time": "2026-12-12 07:00:00",
+      "source": "21世纪经济报道",
+      "tag": "中国"
+    },
+    {
+      "title": "事关普通纪念币，央行：调整预约兑换限额、代领人数，以技术打击“黄牛”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4a0lfbnBMTUpTY0Ffc0VJS0hITVZycURvemhYU2NldjZ2ZkI1TDFzSDF1ZWxjV2VaOURVSmZYM2dmU2lqUWJIYUFMRFdzVE5uUEZ0T0ZZNkF6QzB1VUlKOXdiWQ?oc=5",
+      "time": "2026-12-12 03:43:06",
+      "source": "东方财富网",
+      "tag": "中国"
+    },
+    {
+      "title": "中国央行：普通纪念币预约兑换限额调整至每人10枚",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KNThwcXdsNEw0cFl6al9NaXA3ZTZJNWR1ZE9iRGgwTU9xMlc3ZEE0YU9uX3NZVDdMUExVbHhLb19LZVpNOEZvV19uU21JYWp4Tl9ZenRUbXFmT2UwV083UGItbm40Wm92?oc=5",
+      "time": "2026-12-11 23:35:18",
+      "source": "中国新闻网",
       "tag": "中国"
     },
     {
@@ -230,100 +286,41 @@
       "tag": "中国"
     },
     {
-      "title": "美银策略师建议待美联储转向降息、资金大幅流出股市后再买入风险资产",
-      "summary": "美国银行的Michael Hartnett表示，投资者应等到政策制定者转向降息、股市出现大规模资金外流后，才买入风险较高的资产。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcunfi4893432.shtml",
-      "time": "2026-12-11 20:39:51",
-      "source": "环球市场播报",
-      "tag": "中国"
-    },
-    {
-      "title": "一个多月里四度被重磅会议提及，“稳市机制”布入宏观政策大局",
-      "summary": "21世纪经济报道 记者 崔文静 12月9日至10日，中央经济工作会议在北京举行，部署2027年经济工作。会议在“统筹发展和安全”项下提出“完善资本市场稳市机制...",
-      "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcunfm6283861.shtml",
-      "time": "2026-12-11 20:30:08",
-      "source": "21世纪经济报道",
-      "tag": "中国"
-    },
-    {
-      "title": "央行：坚定维护货币、债券、股票、外汇等金融市场稳定运行",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkJjZEhXY3hFMS0wMWZtMkRjM1hmU3RvQ1B0QWVNb1NJc0FheGhpNGZDZU1OLWNyY1huU1BTR29tdF9xLXBuTFJQTF9iTHdCYUR0UW5zM2N6NlBlRnJLN2RjMDk5MmtqTWI1SGtub3Q0RHVWakNKbmo2NXMxOU8xR3YybDJtUWFYUm9PUg?oc=5",
-      "time": "2026-12-11 20:29:00",
-      "source": "21财经",
-      "tag": "中国"
-    },
-    {
-      "title": "中国证监会严肃查处晶华微财务造假案件 依法启动退市程序",
-      "summary": "【中国证监会严肃查处晶华微财务造假案件】近日，中国证监会对杭州晶华微电子股份有限公司（简称晶华微）财务造假案件作出行政处罚事先告知。经查，晶华微2022年相关披露文件虚增收入和利润，涉嫌欺诈发行、定期报告信息披露违法违规等。中国证监会拟对上市公司罚款1.1亿元，对5名责任人员合计罚款4200万元并采取3-10年证券市场禁入措施。晶华微涉嫌触及重大违法强制退市情形，上交所将依法启动退市程序。",
-      "url": "https://finance.eastmoney.com/a/202612113953714176.html",
-      "time": "2026-12-11 20:23:37",
-      "source": "证监会网站",
-      "tag": "中国"
-    },
-    {
-      "title": "证监会出手！实控人、原实控人双双被立案！",
-      "summary": "来源：资本秘闻 涉嫌信披违法违规，天普股份（605255）实控人杨龚轶凡等遭证监会立案。 12月11日晚间，天普股份披露公告称，公司实际控制人、董事长杨龚轶凡...",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-11/doc-inkcunfm6266066.shtml",
-      "time": "2026-12-11 20:08:26",
-      "source": "市场资讯",
-      "tag": "中国"
-    },
-    {
-      "title": "美国11月CPI：通胀粘性仍存，加息预期升温",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDZvbU1rSGxiRVJZMHFQYUpUUHVjQmJsSTJmMWlJWGFBTWtjei1ma1J0NTFldno4WVBpTS03QndGTzZ1Y0R6c0tta0tuajZlSkNuVHZKVXFmZlk5OHpyQzh5OVRadGFKRDRGNWx5d3FUeElVYXZmQjRQZ1FuakE0Vm5ubmp3MU9aRnJscw?oc=5",
-      "time": "2026-12-11 19:57:21",
-      "source": "Sohu",
-      "tag": "中国"
-    },
-    {
-      "title": "央行：稳步推进人民币国际化，提升人民币计价、支付、投融资、储备等国际货币功能",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vTVdPSHB0WFp1UFNveDZwTDItZS13aE9BSDhjLWNteGdJTWlXYm9zRTUtcE00VklXeUFvU2cteVZnODIxSzdBekJ1cXpiMmF1Q29VZ0NFVHhDbTJSYXdETw?oc=5",
-      "time": "2026-12-11 19:35:14",
-      "source": "证券之星",
-      "tag": "中国"
-    },
-    {
       "title": "央行：综合运用降准降息等多种货币政策工具，保持流动性充裕",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcGlYQWwzLUxHUnR4R19WQVdabzVxR0F0UktrbXFCWUwxOFNxeG5BbkZHTXlaeGlXWEJsNmNkVEd4YV9Ddkl2OVZhLTl6M1V1?oc=5",
-      "time": "2026-12-11 19:33:14",
-      "source": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTVaSUpMWlQwSDVLcFhEY0Q2Zi1vS0VGUFJ0OTRic3dUSWVmczNYbXFwWklmVkJ5U0dmNldDYW9MMFpoNEZmZ2dKT3dqc014WUV0SmJPVjk0cUZoMHlxMW9lVVlkaG5DdDFSOTVSdlJiaFNSWl90Tkt2WjlUOFpJUDVyRDNZQWRrbzY4ZA?oc=5",
+      "time": "2026-12-11 20:56:46",
+      "source": "21财经",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "黄仁勋承诺将通过加强有关的监管措施 来防止芯片流入中国 中方回应",
-      "summary": "【黄仁勋承诺收紧AI芯片管控 外交部回应】外交部发言人毛宁主持例行记者会。有记者提问，英伟达首席执行官黄仁勋承诺，将通过加强有关的监管措施，包括保留人工智能计算系统的所有权、要求披露最终用户等措施，来防止芯片流入中国，请问中方对这些新措施有何评论？是否会影响中国AI产业发展速度？毛宁表示，关于美国输华芯片的问题，中方的立场是一贯的，中国科技的发展靠的是自主创新和开放合作。",
-      "url": "https://finance.eastmoney.com/a/202612113953431660.html",
-      "time": "2026-12-11 15:29:04",
-      "source": "中国新闻社",
+      "title": "AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍",
+      "summary": "美东时间周五，埃隆·马斯克在X平台发文称，未来2至3年内，AI智能体（AIAgents）消耗的token量将达到人类用户的1000倍。他引用了a16z基于OpenRouter数据制作的图表：截至11月30日，AI智能体类API密钥每周消耗token规模达203万亿，而人类用户仅为24.4万亿。按当前数据计算，AI智能体token消耗量约为人类的8.3倍。",
+      "url": "https://finance.eastmoney.com/a/202612123954146482.html",
+      "time": "2026-12-12 09:06:01",
+      "source": "财联社",
       "tag": ""
     },
     {
-      "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？",
+      "title": "中国资产，拉升！特朗普，最新发声！美联储，大消息",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91QUFQaF90ODN1OUJyXzBMQUFqeW9ST0otZHdtbF9kb2Z5RmNRTTVvTjFHTFdWaHdLZmhickZHSFVVM2c2aXZZM09wYTVyM1hmdW0wYXdvc2tiZGxLQTZMNA?oc=5",
-      "time": "2026-12-11 13:34:31",
-      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RWGViZmt1UnN2cXkwbk52ZV9jZ091NmwtRTlwcDA4Vk5BWHgzWko1MFlJekJCREN5cUZScWk0WGZaaW5ZanNHS2VMLTdWdUFaV2dsb3pLSmFhbHgyMnFrby1taw?oc=5",
+      "time": "2026-12-12 07:52:00",
+      "source": "金融界",
       "tag": "美国"
     },
     {
-      "title": "美联储鹰派加息遇上AI抛售恐慌，美元剑指七周连涨! 奔向特朗普2024年胜选以来最长周线涨势_滚动新闻_财经",
+      "title": "隔夜美股 | 美联储时隔四个月重启储备管理购债 三大指数本周收跌 美元创特朗普2024年胜选来最长连周上涨纪录",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IRHdET1BtS0pFMGxfbkVvSGVXSGRtTjA0b0Q3OUVZem4wX3NFUE9ac2NpWGxfME12M0JfdWQzTDNmbkVKRVViX0FVckRteWVidTZSZXpUb0VWeGF3NDN6VQ?oc=5",
-      "time": "2026-12-11 12:02:51",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eHJkaF95SzZ4UEN1amlHMWoybzFubDlSRTA3SHdsb2dabnBSSFVZa3dmTUZqS3FWWklFYjNpNlNWdHNyZERSNndhUnRyR1hxc2RqV0hDZndTbTlCUl9ueQ?oc=5",
+      "time": "2026-12-12 07:00:00",
       "source": "证券之星",
       "tag": "美国"
     }
   ],
   "warnings": [
-    "行业板块沿用上次成功数据",
-    "行情：东方财富接口不可用，已改用新浪行情",
-    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）",
-    "行业产业：板块行情本期未取到"
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
   ]
 }
