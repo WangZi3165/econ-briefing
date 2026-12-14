@@ -1,161 +1,143 @@
 {
-  "generated_at": "2026-12-13T09:33:00.933634+08:00",
+  "generated_at": "2026-12-14T09:27:04.670580+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3629.1,
-      "change_pct": -0.65,
+      "value": 3630.0644,
+      "change_pct": 0.026631962725498504,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10684.36,
-      "change_pct": -1.03,
+      "value": 10753.406,
+      "change_pct": 0.6462625687254864,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2316.96,
-      "change_pct": -0.96,
+      "value": 2333.087,
+      "change_pct": 0.6961282854501372,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3989.75,
-      "change_pct": -0.68,
+      "value": 3993.0986,
+      "change_pct": 0.08389996849929027,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22227.41,
-      "change_pct": -0.88,
+      "value": 22388.17,
+      "change_pct": 0.72,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7066.17,
+      "value": 7066.1699,
       "change_pct": 0.28,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 48993.88,
+      "value": 48993.8789,
       "change_pct": -0.31,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 23587.96,
-      "change_pct": 1.09,
+      "value": 23587.9616,
+      "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6856,
-      "change_pct": 0.03,
+      "value": 6.6835,
+      "change_pct": -0.0074805505685171525,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0784,
-      "change_pct": 0.19,
+      "value": 1.0782,
+      "change_pct": 0.0,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.383,
-      "change_pct": -0.16,
+      "value": 161.44,
+      "change_pct": 0.037179328293479585,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.49,
-      "change_pct": -0.18,
+      "value": 105.5193,
+      "change_pct": 0.02322389349995735,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 76.95,
-      "change_pct": -6.06,
+      "value": 77.704,
+      "change_pct": 0.6528497409326262,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3753.4,
-      "change_pct": 0.2,
+      "value": 3750.486,
+      "change_pct": 0.1812645244009925,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 43.885,
-      "change_pct": -0.99,
+      "value": 43.92,
+      "change_pct": 0.5448468476717983,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.4885,
-      "change_pct": -1.14,
+      "value": 5.47942,
+      "change_pct": 0.2822108345534424,
       "decimals": 3
     }
   ],
   "sectors": [
     {
-      "name": "其他养殖",
-      "change_pct": 8.46,
-      "net_inflow_yi": 0.95468432,
+      "name": "游戏Ⅲ",
+      "change_pct": 3.03,
+      "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "院线",
-      "change_pct": 5.14,
-      "net_inflow_yi": 0.88341133,
+      "name": "游戏Ⅱ",
+      "change_pct": 3.03,
+      "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "人工景区",
-      "change_pct": 4.76,
-      "net_inflow_yi": 0.70367004,
+      "name": "视频媒体",
+      "change_pct": 2.68,
+      "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "清洁小家电",
-      "change_pct": 4.73,
-      "net_inflow_yi": -8.39019936,
+      "name": "其他数字媒体",
+      "change_pct": 2.65,
+      "net_inflow_yi": null,
       "kind": "领涨"
-    },
-    {
-      "name": "白银",
-      "change_pct": -5.57,
-      "net_inflow_yi": -1.27319792,
-      "kind": "领跌"
-    },
-    {
-      "name": "集成电路制造",
-      "change_pct": -4.87,
-      "net_inflow_yi": -13.42337952,
-      "kind": "领跌"
-    },
-    {
-      "name": "贵金属",
-      "change_pct": -4.32,
-      "net_inflow_yi": -7.93739376,
-      "kind": "领跌"
     }
   ],
   "china": [
@@ -214,115 +196,114 @@
   ],
   "news": [
     {
-      "title": "上万股民踩雷！新老实控人双双被立案 去年狂涨16倍 如今年内跌超七成",
-      "summary": "12月11日晚间，天普股份发布公告称，公司实际控制人、董事长杨龚轶凡，控股股东一致行动人中昊芯英（杭州）科技股份有限公司，原实际控制人尤建义，于当日收到证监会下发的《立案告知书》。因涉嫌信息披露违法违规，证监会决定对上述三方进行立案。天普股份称，公司将持续关注该事项的进展情况，并严格按照相关法律法规的规定和监管要求及时履行信息披露义务。敬请广大投资者理性投资，注意投资风险。",
-      "url": "https://finance.eastmoney.com/a/202612133954277990.html",
-      "time": "2026-12-13 09:18:34",
-      "source": "华夏时报",
+      "title": "央行开展3190亿元隔夜逆回购操作",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UYzNXTFZqVFJMQS1KZWNaakZUU2tDZlkzT29yTkVuX205aHVoVmpBQzZGc0JMcWZScnR4NW1Ua292bjFMVE1ObHREU3FaWTNadGNV?oc=5",
+      "time": "2026-12-14 09:22:00",
+      "source": "大河财立方",
       "tag": "中国"
     },
     {
-      "title": "罗博特科于12月11日斥资1499.67万元回购6.29万股A股",
-      "summary": "罗博特科（03757）发布公告，于2026年12月11日斥资1499.67万元回购6.29万股A股，每股回购价格为237.93至238.87元。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxm2370588.shtml",
-      "time": "2026-12-13 09:15:19",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "A股重要调整明起实施！两大核心红利指数迎来编制方案修订",
-      "summary": "12月14日，A股多个指数将调样。此外，多个指数编制方案将迎修订，修订将于12月14日起实施。深圳证券交易所和深圳证券信息有限公司决定于12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。",
-      "url": "https://finance.eastmoney.com/a/202612133954277861.html",
-      "time": "2026-12-13 09:14:53",
-      "source": "21世纪经济报道",
-      "tag": "中国"
-    },
-    {
-      "title": "江西铜业股份于12月11日斥资约1559.14万元回购53.62万股A股",
-      "summary": "江西铜业股份（00358）发布公告，于2026年12月11日，该公司斥资约人民币1559.14万元回购53.62万股A股，每股回购价格为人民币28.91-29.53元。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxm2369971.shtml",
-      "time": "2026-12-13 09:14:30",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "富力地产前11个月总销售收入约114.7亿元 同比减少9.69%",
-      "summary": "富力地产（02777）发布公告，本集团于2026年11月的月内总销售收入共约人民币8.83亿元，销售面积达约67，100平方米；累计至2026年11月底，总销售收入约人民币114.7亿元...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxv5325389.shtml",
-      "time": "2026-12-13 09:13:49",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "山东黄金于12月11日耗资约244.07万元回购10万股A股",
-      "summary": "山东黄金（01787）公布，2026年12月11日耗资约244.07万元回购10万股A股股份。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxq4790125.shtml",
-      "time": "2026-12-13 09:06:30",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "麦迪森控股附属向客户垫付本金额500万元的贷款",
-      "summary": "麦迪森控股（08057）发布公告，于2026年12月11日，公司间接附属公司润通小贷（作为贷方）与客户（作为借方）订立贷款协议，据此，润通小贷同意向客户垫付本金额为人民币500...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxq4789147.shtml",
-      "time": "2026-12-13 09:04:23",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "涉嫌欺诈发行！1.53亿元天价罚单“砸向”晶华微，外资股东启动投资者先行赔付",
-      "summary": "华夏时报记者 胡金华 上海报道 科创板上市公司晶华微（688130.SH）因涉嫌财务造假、欺诈发行，收到证监会开出的天价罚单。 12月11日晚间...",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-13/doc-inkcxwxm2366643.shtml",
-      "time": "2026-12-13 09:03:21",
+      "title": "中信建投期货：12月14日黑色系早报",
+      "summary": "钢材早报：需求转弱，期钢震荡下行 市场信息： 1、 国务院总理12月11日主持召开国务院常务会议。会议强调，要靠前发力保持明年经济平稳运行...",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-14/doc-inkeahen4022806.shtml",
+      "time": "2026-12-14 09:14:39",
       "source": "市场资讯",
       "tag": "中国"
     },
     {
-      "title": "中际旭创于12月11日斥资约2203.25万元回购5.41万股A股",
-      "summary": "中际旭创（03308）发布公告，于2026年12月11日该公司斥资约2203.25万元回购5.41万股A股，回购价格为每股393.98至415元。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-13/doc-inkcxwxq4788086.shtml",
-      "time": "2026-12-13 09:02:33",
+      "title": "印度央行给金融AI立规矩",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpTE5kejRGVWlyRU1SbGRkdkhtZ2ZXY2dHRHZWQWhpcDY1TXJiRFI3bWFiYlRpcFM2OXhSNndCdk9qYTJ6dWdRUWJ1amdGNTdJaHF0V3RyRUk0VEVnTDM1RjNsMA?oc=5",
+      "time": "2026-12-14 09:10:07",
+      "source": "移动支付网",
+      "tag": "中国"
+    },
+    {
+      "title": "央行：进一步加快自主可控的跨境人民币支付体系建设和发展",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaklqbWFFcG1XMFdsd2Z0ZVpEeWRtbWcxdGl6QVQ2OEl5eFZJWmdnUDJka2VXNEgzOUpWQ19BOXJudl9FaUNNMmxMRk1tVW5SdGxGN1Z1Skk4TmptWnBQaVBRYw?oc=5",
+      "time": "2026-12-14 09:07:02",
+      "source": "移动支付网",
+      "tag": "中国"
+    },
+    {
+      "title": "【一周观察】央行公示多个金融科技创新应用，建行2家分行收数据安全罚单",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWUlZrVW1NSzdaX3dsQ0F5TUpkLTFBTUh6VmFQeFJ5ZGNCNlduQXdtMEplcnpUZ2FJQUx0V0VBV2xUSE1icWlqMjFaZHRvQ0dnWWJOUmg5RkVLQ0hWOUlrdk9Tbw?oc=5",
+      "time": "2026-12-14 08:58:48",
+      "source": "移动支付网",
+      "tag": "中国"
+    },
+    {
+      "title": "吉宏股份取得金融机构股票回购专项贷款承诺函",
+      "summary": "吉宏股份（02603）发布公告，公司于近日取得中国农业银行股份有限公司厦门海沧支行出具的《贷款承诺函》，主要内容如下：贷款金额：不超过人民币4500万元；贷款期限：三年...",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwt3154795.shtml",
+      "time": "2026-12-14 08:53:54",
       "source": "新浪港股",
       "tag": "中国"
     },
     {
-      "title": "环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情",
+      "title": "中央经济工作会议全新部署 八大首席联合找“增量”",
+      "summary": "作为定调来年经济工作方向的最高级别会议，中央经济工作会议已落下帷幕。财联社梳理发现，本次会议在资本市场、就业、房地产、消费、科技、风险治理等多个领域的表述出现了近年来少有的结构性调整，八位券商首席经济学家、分析师给出了解读。一是资本市场稳定纳入统筹发展和安全的范畴，券商首席认为，会议把稳市机制放进防风险框架，意味着稳资本市场已提升到关乎经济社会发展底线问题的层级。",
+      "url": "https://finance.eastmoney.com/a/202612143954458547.html",
+      "time": "2026-12-14 08:47:00",
+      "source": "财联社",
+      "tag": "中国"
+    },
+    {
+      "title": "中国11月经济数据将出炉；三大央行将公布利率决议",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUG9NVnRORDNjTl82Z0JQbHNmbUoweHdwVWFweGEyczRfaHR0Qmwwc21UYUNmdjN6ck9MM1dBZEs5WG5lSHJvV25Mclh2NGlxNFpBeW9UYUZiQ3oyMURlSzBiX3A4aXk5Y0E?oc=5",
-      "time": "2026-12-13 08:42:08",
-      "source": "中金在线",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtM0JPckl5bVlsZHF6Rmt6VjZGRUpBT3o5a01MX2dBdTZYMWxJX2Ftb09venNRbjNrdEVNT0lfVkxybXNjLTNETUJNT2RhbzI3WDF3UVoxUzFYeFh5YUtCSUV3?oc=5",
+      "time": "2026-12-14 08:35:20",
+      "source": "同花顺财经",
+      "tag": "中国"
+    },
+    {
+      "title": "A股热点前瞻｜华为昇腾发货量突破百万；沪深北交易所重启房企发债；多国连遭AI网络攻击",
+      "summary": "【A股热点前瞻】（1）多国连遭AI网络攻击，网安建设迎技术与政策共振。（2）沪深北交易所重启房企发债，融资从主体信用转向项目情况。（3）华为昇腾发货量突破百万，国产算力链成长空间打开。",
+      "url": "https://finance.eastmoney.com/a/202612143954450427.html",
+      "time": "2026-12-14 08:30:58",
+      "source": "东方财富研究中心",
+      "tag": "中国"
+    },
+    {
+      "title": "央行：坚定维护金融市场稳定运行；A股多只重要指数样本股今日调整 丨盘前情报",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamRuU092QzM0eDVRVmZzYmo5R21pR1NheEhtbWZlZ2R6bjdOZEljc3JkN3Mya0tqeGhxNVBiUFpXZEhEN2t0aXVfT0p2c0QzckQ2T1ZRREhqYnd6NjJkemUzZ185Nmd4OVpwQ01HMHB1V0NmanNFdXcxem81ZUs0UUU4aTBkQVFTSUgxWg?oc=5",
+      "time": "2026-12-14 08:25:00",
+      "source": "21财经",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "美联储理事：我收到了特朗普“敦促降息”的邮件，但看完就删掉了",
+      "title": "无惧市场抛售和特朗普压力？美联储多位官员“鹰言鹰语”：通胀阴霾未散！",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZjd5bGQxSE1LMWR0bkQ5ZVViNzU4MWlQZHQybWhDWTBJeVhpZm5jUWpfV2pyaVFOM2ZweF83ZmttTTR5WHA4XzVJcy0?oc=5",
-      "time": "2026-12-12 22:20:30",
-      "source": "凤凰网",
-      "tag": "中国"
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80Q0RIekxzWk5KWF8wRWFPMG5vMVYzVmFuUHpfU202VVp3SkZoMk9HcVVBOGNfNVg4VTZWRjVpYjlqb0RIMnNfZg?oc=5",
+      "time": "2026-12-13 10:31:30",
+      "source": "财联社",
+      "tag": "美国"
     },
     {
-      "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51RXhMTENvV05LOFJYOExRZFVkYlNvNUczcDh6LVpIX1plSmpoeU5XT0xZaVZGUmp2RFNMVl9hbjdiSC1BN1IyTw?oc=5",
-      "time": "2026-12-12 10:02:00",
-      "source": "财联社",
-      "tag": "中国"
+      "title": "特朗普称俄罗斯和乌克兰问题可能成为G20峰会最大议题",
+      "summary": "美国总统特朗普表示，明天将在佛罗里达州多拉尔开幕的二十国集团（G20）峰会上，俄罗斯和乌克兰问题将受到广泛讨论，甚至可能成为讨论最多的议题。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeahet4627908.shtml",
+      "time": "2026-12-14 09:09:36",
+      "source": "环球市场播报",
+      "tag": "美国"
     },
     {
-      "title": "美国、乌克兰隔空打起口水仗！特朗普敦促泽连斯基尽快达成协议",
-      "summary": "综合新华网等媒体报道，美国总统特朗普与乌克兰总统泽连斯基于美国当地时间周五晚间进行了一次超过50分钟的通话。同时有消息人士称，这次的通话氛围“并不轻松”，美国总统有时还会“提高声量”。作为背景，特朗普周五也与俄罗斯总统普京进行通话，推进俄罗斯在乌克兰实行两段“节日停火”，涵盖12月31日至1月2日的新年时段，以及1月6日至8日的东正教圣诞节期间。",
-      "url": "https://finance.eastmoney.com/a/202612133954261619.html",
-      "time": "2026-12-13 05:05:00",
-      "source": "财联社",
+      "title": "特朗普称美国可能对伊朗发动攻势 以结束战争",
+      "summary": "美国总统特朗普表示，美国可能不得不采取攻势并结束伊朗战争。 特朗普在二十国集团（G20）峰会前夕于佛罗里达州会晤沙特阿拉伯国防部长时发表上述谈话。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeaher3030386.shtml",
+      "time": "2026-12-14 09:03:53",
+      "source": "环球市场播报",
       "tag": "美国"
     }
   ],
   "warnings": [
-    "行业板块沿用上次成功数据",
-    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）",
-    "行业产业：板块行情本期未取到"
+    "行情：东方财富接口不可用，已改用新浪行情",
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
   ]
 }
