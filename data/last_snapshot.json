@@ -1,141 +1,141 @@
 {
-  "generated_at": "2026-12-14T09:27:04.670580+08:00",
+  "generated_at": "2026-12-15T09:27:12.189298+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3630.0644,
-      "change_pct": 0.026631962725498504,
+      "value": 3615.5191,
+      "change_pct": -0.46980043137325733,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10753.406,
-      "change_pct": 0.6462625687254864,
+      "value": 10690.597,
+      "change_pct": -0.5422054283247157,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2333.087,
-      "change_pct": 0.6961282854501372,
+      "value": 2307.696,
+      "change_pct": -0.6434485570520843,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3993.0986,
-      "change_pct": 0.08389996849929027,
+      "value": 3976.1621,
+      "change_pct": -0.5525585813090261,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22388.17,
-      "change_pct": 0.72,
+      "value": 22050.17,
+      "change_pct": -1.26,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7066.1699,
-      "change_pct": 0.28,
+      "value": 6984.5801,
+      "change_pct": -1.15,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 48993.8789,
-      "change_pct": -0.31,
+      "value": 48499.5508,
+      "change_pct": -1.01,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 23587.9616,
-      "change_pct": 0.0,
+      "value": 23308.7494,
+      "change_pct": -1.18,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6835,
-      "change_pct": -0.0074805505685171525,
+      "value": 6.6957,
+      "change_pct": -0.03433860853986337,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0782,
+      "value": 1.0741,
       "change_pct": 0.0,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.44,
-      "change_pct": 0.037179328293479585,
+      "value": 161.87,
+      "change_pct": 0.02471729592781191,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.5193,
-      "change_pct": 0.02322389349995735,
+      "value": 105.9349,
+      "change_pct": 0.013028565602124509,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 77.704,
-      "change_pct": 0.6528497409326262,
+      "value": 77.443,
+      "change_pct": -0.0993292053663497,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3750.486,
-      "change_pct": 0.1812645244009925,
+      "value": 3693.54,
+      "change_pct": 0.10678664353860334,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 43.92,
-      "change_pct": 0.5448468476717983,
+      "value": 42.222,
+      "change_pct": 0.24454521712291566,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.47942,
-      "change_pct": 0.2822108345534424,
+      "value": 5.282279999999999,
+      "change_pct": -0.4939248375247396,
       "decimals": 3
     }
   ],
   "sectors": [
     {
-      "name": "游戏Ⅲ",
-      "change_pct": 3.03,
+      "name": "磨具磨料",
+      "change_pct": 1.51,
       "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "游戏Ⅱ",
-      "change_pct": 3.03,
+      "name": "热力服务",
+      "change_pct": 1.5,
       "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "视频媒体",
-      "change_pct": 2.68,
+      "name": "综合乘用车",
+      "change_pct": 1.38,
       "net_inflow_yi": null,
       "kind": "领涨"
     },
     {
-      "name": "其他数字媒体",
-      "change_pct": 2.65,
+      "name": "百货",
+      "change_pct": 1.36,
       "net_inflow_yi": null,
       "kind": "领涨"
     }
@@ -173,10 +173,10 @@
     },
     {
       "label": "M2 同比",
-      "value": 4.4,
+      "value": 4.2,
       "unit": "%",
-      "period": "2026年10月",
-      "prev_value": 3.2,
+      "period": "2026年11月",
+      "prev_value": 4.4,
       "source": "东方财富数据中心",
       "decimals": 1,
       "change_unit": "pp"
@@ -185,10 +185,10 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 4.88,
+      "value": 4.86,
       "unit": "%",
-      "period": "2026-12-11",
-      "prev_value": 4.93,
+      "period": "2026-12-14",
+      "prev_value": 4.88,
       "source": "美国财政部",
       "decimals": 2,
       "change_unit": "bp"
@@ -196,110 +196,110 @@
   ],
   "news": [
     {
-      "title": "央行开展3190亿元隔夜逆回购操作",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UYzNXTFZqVFJMQS1KZWNaakZUU2tDZlkzT29yTkVuX205aHVoVmpBQzZGc0JMcWZScnR4NW1Ua292bjFMVE1ObHREU3FaWTNadGNV?oc=5",
-      "time": "2026-12-14 09:22:00",
-      "source": "大河财立方",
-      "tag": "中国"
-    },
-    {
-      "title": "中信建投期货：12月14日黑色系早报",
-      "summary": "钢材早报：需求转弱，期钢震荡下行 市场信息： 1、 国务院总理12月11日主持召开国务院常务会议。会议强调，要靠前发力保持明年经济平稳运行...",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-14/doc-inkeahen4022806.shtml",
-      "time": "2026-12-14 09:14:39",
-      "source": "市场资讯",
-      "tag": "中国"
-    },
-    {
-      "title": "印度央行给金融AI立规矩",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpTE5kejRGVWlyRU1SbGRkdkhtZ2ZXY2dHRHZWQWhpcDY1TXJiRFI3bWFiYlRpcFM2OXhSNndCdk9qYTJ6dWdRUWJ1amdGNTdJaHF0V3RyRUk0VEVnTDM1RjNsMA?oc=5",
-      "time": "2026-12-14 09:10:07",
-      "source": "移动支付网",
-      "tag": "中国"
-    },
-    {
-      "title": "央行：进一步加快自主可控的跨境人民币支付体系建设和发展",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwaklqbWFFcG1XMFdsd2Z0ZVpEeWRtbWcxdGl6QVQ2OEl5eFZJWmdnUDJka2VXNEgzOUpWQ19BOXJudl9FaUNNMmxMRk1tVW5SdGxGN1Z1Skk4TmptWnBQaVBRYw?oc=5",
-      "time": "2026-12-14 09:07:02",
-      "source": "移动支付网",
-      "tag": "中国"
-    },
-    {
-      "title": "【一周观察】央行公示多个金融科技创新应用，建行2家分行收数据安全罚单",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWUlZrVW1NSzdaX3dsQ0F5TUpkLTFBTUh6VmFQeFJ5ZGNCNlduQXdtMEplcnpUZ2FJQUx0V0VBV2xUSE1icWlqMjFaZHRvQ0dnWWJOUmg5RkVLQ0hWOUlrdk9Tbw?oc=5",
-      "time": "2026-12-14 08:58:48",
-      "source": "移动支付网",
-      "tag": "中国"
-    },
-    {
-      "title": "吉宏股份取得金融机构股票回购专项贷款承诺函",
-      "summary": "吉宏股份（02603）发布公告，公司于近日取得中国农业银行股份有限公司厦门海沧支行出具的《贷款承诺函》，主要内容如下：贷款金额：不超过人民币4500万元；贷款期限：三年...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-14/doc-inkczzwt3154795.shtml",
-      "time": "2026-12-14 08:53:54",
+      "title": "上海复旦拟斥资0.5亿元至1亿元回购A股股份",
+      "summary": "上海复旦（01385）发布公告，基于对复旦微电未来发展前景的坚定信心及对公司价值的高度认可，为维护广大投资者利益，引导长期理性价值投资，增强投资者信心...",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-15/doc-inkeemcv2133139.shtml",
+      "time": "2026-12-15 09:25:42",
       "source": "新浪港股",
       "tag": "中国"
     },
     {
-      "title": "中央经济工作会议全新部署 八大首席联合找“增量”",
-      "summary": "作为定调来年经济工作方向的最高级别会议，中央经济工作会议已落下帷幕。财联社梳理发现，本次会议在资本市场、就业、房地产、消费、科技、风险治理等多个领域的表述出现了近年来少有的结构性调整，八位券商首席经济学家、分析师给出了解读。一是资本市场稳定纳入统筹发展和安全的范畴，券商首席认为，会议把稳市机制放进防风险框架，意味着稳资本市场已提升到关乎经济社会发展底线问题的层级。",
-      "url": "https://finance.eastmoney.com/a/202612143954458547.html",
-      "time": "2026-12-14 08:47:00",
+      "title": "央行：前11个月人民币贷款增加11.64万亿元",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zeExaMFdwRmpVVDJXNmR1SFNxZGFYNVpDc3ZSTU4wem44SF9SLWlubmpoRzM5Y2RlUV9yV2dXVlJIVWJuZ2pKNU1JZ0RHNENmV0xxRjFpMA?oc=5",
+      "time": "2026-12-15 09:18:09",
+      "source": "信网",
+      "tag": "中国"
+    },
+    {
+      "title": "凯盛新能拟向控股股东洛玻集团申请总额不超过6亿元的财务借款",
+      "summary": "凯盛新能（01108）公布，为满足公司日常经营周转需求，确保公司生产经营工作持续稳定开展，公司拟向控股股东洛玻集团申请总额不超过人民币6亿元的财务借款...",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-15/doc-inkeemcr2646981.shtml",
+      "time": "2026-12-15 09:17:25",
+      "source": "新浪港股",
+      "tag": "中国"
+    },
+    {
+      "title": "数据资产入表将满3年：超130家A股公司参与 操作细则仍待下沉",
+      "summary": "数据资产入表，施行即将满三年。2024年1月1日，财政部《企业数据资源相关会计处理暂行规定》施行，数据资源首次作为资产进入企业财务报表。当年一季报，25家上市公司率先披露数据资源入表。政策仍在加码。",
+      "url": "https://finance.eastmoney.com/a/202612153955468350.html",
+      "time": "2026-12-15 09:11:56",
       "source": "财联社",
       "tag": "中国"
     },
     {
-      "title": "中国11月经济数据将出炉；三大央行将公布利率决议",
+      "title": "A股盘前播报| 美股跌超1% 央行9000亿逆回购电脑均价涨34.8%_短线策略",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtM0JPckl5bVlsZHF6Rmt6VjZGRUpBT3o5a01MX2dBdTZYMWxJX2Ftb09venNRbjNrdEVNT0lfVkxybXNjLTNETUJNT2RhbzI3WDF3UVoxUzFYeFh5YUtCSUV3?oc=5",
-      "time": "2026-12-14 08:35:20",
-      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVENQU1U2LTY1S2ZMSXdiMXJYckNoUWxmY2F0VGpGZ0cwX0VHcDlQVEd3Y2p0MkFDcGxzWE1pSTJTWnlXUURpVVNLX0ZhYl9KVFNMTGtLVjRaQW1KQ1FSZjVR?oc=5",
+      "time": "2026-12-15 09:01:40",
+      "source": "证券之星",
       "tag": "中国"
     },
     {
-      "title": "A股热点前瞻｜华为昇腾发货量突破百万；沪深北交易所重启房企发债；多国连遭AI网络攻击",
-      "summary": "【A股热点前瞻】（1）多国连遭AI网络攻击，网安建设迎技术与政策共振。（2）沪深北交易所重启房企发债，融资从主体信用转向项目情况。（3）华为昇腾发货量突破百万，国产算力链成长空间打开。",
-      "url": "https://finance.eastmoney.com/a/202612143954450427.html",
-      "time": "2026-12-14 08:30:58",
-      "source": "东方财富研究中心",
+      "title": "日本财务大臣：在扩大财政支出的同时，政府有能力控制国债发行规模",
+      "summary": "日本财务大臣片山皋月表示，尽管财政支出压力不断攀升，但她有信心政府在推行足够积极的财政政策的同时，能够将新国债的发行量控制在一定范围内。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeemcw7504702.shtml",
+      "time": "2026-12-15 08:59:17",
+      "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "央行：坚定维护金融市场稳定运行；A股多只重要指数样本股今日调整 丨盘前情报",
+      "title": "新加坡元跌至逾一年低点 市场预期新加坡金管局将按兵不动",
+      "summary": "新加坡元兑美元跌至逾一年最弱水平，因通胀降温促使市场押注新加坡金管局不会进一步收紧货币政策。 新加坡元兑美元周二小幅下跌，报1.2993，触及去年11月以来最弱水平。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-15/doc-inkeemcw7502870.shtml",
+      "time": "2026-12-15 08:56:09",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "AI决定一切？美国股债“跷跷板”效应创美伊冲突以来最强！",
+      "summary": "【AI决定一切？美国股债“跷跷板”效应创美伊冲突以来最强！】最新迹象显示，不仅是美股，美国国债市场的前景，也正日益与投资者对AI投资热潮能否持续的焦虑深度绑定。当然区别在于，美债与美股的走势方向并不相同……",
+      "url": "https://finance.eastmoney.com/a/202612153955332388.html",
+      "time": "2026-12-15 08:44:54",
+      "source": "财联社",
+      "tag": "中国"
+    },
+    {
+      "title": "移动支付网早报12.15：央行不同意随行付变更，网联推动网络支付发展",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamRuU092QzM0eDVRVmZzYmo5R21pR1NheEhtbWZlZ2R6bjdOZEljc3JkN3Mya0tqeGhxNVBiUFpXZEhEN2t0aXVfT0p2c0QzckQ2T1ZRREhqYnd6NjJkemUzZ185Nmd4OVpwQ01HMHB1V0NmanNFdXcxem81ZUs0UUU4aTBkQVFTSUgxWg?oc=5",
-      "time": "2026-12-14 08:25:00",
-      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xSHBNbkM3aTRlMkVzb2FOaWhTMmpjZVczOFpzZTZzQmMyR3otSUY1LVlBbHotYnB1N0puUWtnWXl4TUxhcXd3MkI4MTJxV0VHZms5YnQtLTR0bFJ5NjhCOXlsQQ?oc=5",
+      "time": "2026-12-15 08:39:55",
+      "source": "移动支付网",
+      "tag": "中国"
+    },
+    {
+      "title": "欧洲央行高层将迎重大调整 德科斯距接棒拉加德仅一步之遥",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wTzAxN1BXY01NblpYWktmN0RKN1RyeFlfT3NTaktUS0RGbFp4VlM0QmFRS1JMMzV2SEhBS216NzN3Tkp3ekE?oc=5",
+      "time": "2026-12-15 08:36:47",
+      "source": "财联社电报",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "无惧市场抛售和特朗普压力？美联储多位官员“鹰言鹰语”：通胀阴霾未散！",
+      "title": "特朗普在G20峰会上抱怨美联储 称希望达成与伊朗的协议 | 环球市场",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80Q0RIekxzWk5KWF8wRWFPMG5vMVYzVmFuUHpfU202VVp3SkZoMk9HcVVBOGNfNVg4VTZWRjVpYjlqb0RIMnNfZg?oc=5",
-      "time": "2026-12-13 10:31:30",
-      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3AzSUdCdGlMdnMwMTZqY1drYzVYMjM0bWJUZENLVUcxMEtKTkR3dGdvcnFYRE4xaHFZcEtEUnladE9TUWRlTTlqWGU1TXd5X2xGNEVDeFNxM1d3LURIR0h5U05KRXBLeFNiUGFtRk9rQWtzNjI2bFVXbFV2QmhLQzZDSFhUUExu?oc=5",
+      "time": "2026-12-15 07:22:00",
+      "source": "Sohu",
       "tag": "美国"
     },
     {
-      "title": "特朗普称俄罗斯和乌克兰问题可能成为G20峰会最大议题",
-      "summary": "美国总统特朗普表示，明天将在佛罗里达州多拉尔开幕的二十国集团（G20）峰会上，俄罗斯和乌克兰问题将受到广泛讨论，甚至可能成为讨论最多的议题。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeahet4627908.shtml",
-      "time": "2026-12-14 09:09:36",
-      "source": "环球市场播报",
+      "title": "中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cm8yNEtBR3ZpUS1GdmZrN0Z0VlgxX1FMNmFrMmxHX2tMdWNlWFhEY21lMUNXa19GNFZLY0JINU1reEdSNkF1UG1mcXRKZEsyVFFEMDdMMTVNZG4wbkNHVkVNOV9jOEMzRDk0?oc=5",
+      "time": "2026-12-15 07:07:47",
+      "source": "联合早报",
       "tag": "美国"
     },
     {
-      "title": "特朗普称美国可能对伊朗发动攻势 以结束战争",
-      "summary": "美国总统特朗普表示，美国可能不得不采取攻势并结束伊朗战争。 特朗普在二十国集团（G20）峰会前夕于佛罗里达州会晤沙特阿拉伯国防部长时发表上述谈话。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeaher3030386.shtml",
-      "time": "2026-12-14 09:03:53",
-      "source": "环球市场播报",
-      "tag": "美国"
+      "title": "美国总统特朗普表示：美联储工作不到位 如果美联储降息 GDP增长将会更快",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjMVl6blFBWVFBVkJfTzhqdGtnVTNYdmNvZnRuZUk1a0NDUXdhNDk4Z1ZHc243ek5TcTZqa0lTdFFhUFpFSVJKOE1CQnJUMW9ZdnF1eHRJVzlpTm5XYnZONk51Zw?oc=5",
+      "time": "2026-12-15 00:25:20",
+      "source": "东方财富网",
+      "tag": "中国"
     }
   ],
   "warnings": [
