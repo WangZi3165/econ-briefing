@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-16T09:03:00.067650+08:00",
+  "generated_at": "2026-12-17T08:50:43.148354+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3627.36,
-      "change_pct": -0.01,
+      "value": 3622.11,
+      "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10771.87,
+      "value": 10806.19,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2329.16,
+      "value": 2359.21,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3990.81,
-      "change_pct": -0.01,
+      "value": 3995.2,
+      "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22126.359,
-      "change_pct": 0.0,
+      "value": 21956.81,
+      "change_pct": -0.77,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 6893.46,
-      "change_pct": -1.3,
+      "value": 6974.08,
+      "change_pct": 1.17,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 47713.51,
-      "change_pct": -1.62,
+      "value": 47916.42,
+      "change_pct": 0.43,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 23106.43,
-      "change_pct": -0.87,
+      "value": 23448.5,
+      "change_pct": 1.48,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.7045,
-      "change_pct": -0.03,
+      "value": 6.7161,
+      "change_pct": -0.04,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0762,
-      "change_pct": 0.0,
+      "value": 1.0671,
+      "change_pct": 0.04,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.781,
-      "change_pct": -0.02,
+      "value": 162.075,
+      "change_pct": -0.09,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 105.81,
-      "change_pct": -0.01,
+      "value": 106.56,
+      "change_pct": -0.03,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 75.93,
-      "change_pct": -0.2,
+      "value": 78.7,
+      "change_pct": 0.46,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3717.9,
-      "change_pct": -0.54,
+      "value": 3682.7,
+      "change_pct": 1.21,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 42.86,
-      "change_pct": -1.09,
+      "value": 42.705,
+      "change_pct": 2.24,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.307,
-      "change_pct": -0.16,
+      "value": 5.343,
+      "change_pct": 0.94,
       "decimals": 3
     }
   ],
@@ -185,10 +185,10 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 4.84,
+      "value": 4.9,
       "unit": "%",
-      "period": "2026-12-15",
-      "prev_value": 4.86,
+      "period": "2026-12-16",
+      "prev_value": 4.84,
       "source": "美国财政部",
       "decimals": 2,
       "change_unit": "bp"
@@ -196,109 +196,109 @@
   ],
   "news": [
     {
-      "title": "协鑫集成遭证监会立案  投资者或可索赔",
-      "summary": "2026年12月15日晚间，协鑫集成发布《关于公司、控股股东及实际控制人收到中国证券监督管理委员会立案告知书的公告》。公告显示：协鑫集成科技股份有限公司...",
-      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-16/doc-inkehukt1784696.shtml",
-      "time": "2026-12-16 08:50:52",
+      "title": "移动支付网早报12.17：央行发布普惠金融报告，两大支付平台被攻击",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BR2NUUjF0dFZYQXlBRFJIckhhNnpCSjcxYTJRUHJoT01NTGNiRjdFU3dOVVdQNUxLZnprZWZ3TlRsME1qTi1pUzI2aGtZNE02QWxlYWpRMjgtc2ZyTGZfS0xwWQ?oc=5",
+      "time": "2026-12-17 08:35:29",
+      "source": "移动支付网",
+      "tag": "中国"
+    },
+    {
+      "title": "A股热点前瞻丨高层调研部署“三农”工作；机构称光芯片或成AI时代核心元件",
+      "summary": "【A股热点前瞻】（1）高层调研部署“三农”工作，粮食安全再加固。（2）光芯片2031年需求或达49.5亿颗，AI驱动高速扩容。（3）Optimus被曝明年上岗“洗车”，机器人应用场景拓展。",
+      "url": "https://finance.eastmoney.com/a/202612173957436115.html",
+      "time": "2026-12-17 08:30:53",
+      "source": "东方财富研究中心",
+      "tag": "中国"
+    },
+    {
+      "title": "新西兰第三季度经济增速不及预期 预示央行未来加息步伐将缓慢",
+      "summary": "新西兰第三季度经济增长低于预期，强化了投资者对央行未来几个月将采取渐进加息方式的预期。 周四公布的官方数据显示，新西兰第三季度国内生产总值环比增长0.3%，低于0...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxkf7349872.shtml",
+      "time": "2026-12-17 08:13:11",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "小汽车等消费税征收环节后移：激励地方政府促消费 对企业、消费者影响几何",
+      "summary": "备受关注的消费税改革迈出关键一步。近日，财政部、海关总署、税务总局发布《关于调整消费税征收环节等有关事项的公告》（以下简称《公告》），对小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石、烟花爆竹5个品目的征收环节和税率进行了调整。",
+      "url": "https://finance.eastmoney.com/a/202612173957344845.html",
+      "time": "2026-12-17 08:09:41",
+      "source": "澎湃新闻",
+      "tag": "中国"
+    },
+    {
+      "title": "12月17日投资日历 | 赛力斯AIROB首款消费级四足机器人发布",
+      "summary": "【12月17日投资日历】（1）赛力斯AIROB首款消费级四足机器人发布。（2）美光科技于美东时间12月17日美股盘后公布2027财年第一季度业绩。（3）欧洲央行公布存款机制利率与主要再融资利率。",
+      "url": "https://finance.eastmoney.com/a/202612173957341967.html",
+      "time": "2026-12-17 08:04:06",
+      "source": "东方财富研究中心",
+      "tag": "中国"
+    },
+    {
+      "title": "德科斯正式获任欧洲央行新任行长",
+      "summary": "文章来源：上观新闻△巴勃罗·埃尔南德斯·德科斯（资料图） 当地时间12月16日，欧盟领导人在布鲁塞尔举行的欧洲理事会会议上正式任命西班牙经济学家巴勃罗·埃尔南德斯·德科斯...",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-17/doc-inkekxkf7340824.shtml",
+      "time": "2026-12-17 07:56:21",
       "source": "市场资讯",
       "tag": "中国"
     },
     {
-      "title": "A股热点前瞻丨新一代全国产超节点发布；全国用电负荷首创冬季新高；Apple智能正式入华",
-      "summary": "【A股热点前瞻】（1）新一代全国产超节点发布，高端算力破局。（2）Apple智能正式入华，果链或迎换机催化。（3）今冬全国用电负荷首创冬季新高，电力保供需求升温。",
-      "url": "https://finance.eastmoney.com/a/202612163956421458.html",
-      "time": "2026-12-16 08:34:25",
-      "source": "东方财富研究中心",
+      "title": "中创智领拟发行40.52亿元A股可转换公司债券",
+      "summary": "中创智领（00564）发布公告，经中国证监会同意注册，本公司董事会于2026年12月16日根据股东授权进一步明确本次A股可转换公司债券的具体发行方案。",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-17/doc-inkekxiy0945971.shtml",
+      "time": "2026-12-17 07:54:39",
+      "source": "新浪港股",
       "tag": "中国"
     },
     {
-      "title": "新一代全国产超节点发布；美国11月PPI同比增长5.7%丨盘前情报",
+      "title": "欧洲理事会任命德科斯为欧洲央行下任行长",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWsxQXcwOXc5ODNIZUJYZndqeW94ZklISHFJa2tPZ2R4YTdXVmkxNjBpYlNEZW5WLTNRU1NWc2RYazRXejNuNkRwTXdYTUk4X1RENzBzOHJkdGtXRjktMGhOTFNOTFROM3I1bWlqckNVN21fdktsT0FKb01jbmNkTVlkNXRKQjlUcUVVZA?oc=5",
-      "time": "2026-12-16 08:34:00",
-      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZR0dnZ2J6NW91dzBKbUpWOW5hWDVjTFpWcmNrUzEwMjFKc0RPWmNkOW9IZUlkRzVFbmhXU01Db3NWUTR6NFNFc2VWUjZXU1lWY2w4?oc=5",
+      "time": "2026-12-17 07:47:24",
+      "source": "大河财立方",
       "tag": "中国"
     },
     {
-      "title": "全球央行黄金操作分化，谁还买，谁在卖？",
+      "title": "金价跌破3650！美元狂飙压制无息资产，全球央行决议成下一胜负手",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQSklDQmk0NEw2dXJMTVpFeElrc3ZmTzJCclhkUWJaVUdKQjh0Y014TnVqVEVFLWVLUnVpVUI3RWpWUTdjREpLOXQ2eGI5MHFN?oc=5",
-      "time": "2026-12-16 08:17:54",
-      "source": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWFNcWRVdHJXYUFvMjNDdG5KSEhHaUg5d0VIeWtZbHQ0NDhyX3Z5NVBXcFhJRGtFMjhJWEw5OGpSVnpOQ1E0RjhZMHNSc1NnaThVb0JqVTJyalRmNmpVVWw2dG1DbWJ3SDZRR3dMeDFFSHdPcjVuSlh3UzZtZGRQdnMxSzR5QlUzRVhUVw?oc=5",
+      "time": "2026-12-17 07:39:50",
+      "source": "Sohu",
       "tag": "中国"
     },
     {
-      "title": "12月16日投资日历 | 羲禾科技科创板新股申购",
-      "summary": "【12月16日投资日历】（1）今日新股申购：羲禾科技。（2）美国商务部公布美国11月零售销售数据。（3）美联储理事鲍曼就“货币政策与监管”发表讲话。",
-      "url": "https://finance.eastmoney.com/a/202612163956390555.html",
-      "time": "2026-12-16 08:02:24",
-      "source": "东方财富研究中心",
-      "tag": "中国"
-    },
-    {
-      "title": "海底捞创始人张勇转任颐海国际执行董事：基本年薪1000万元 夫妇二人为控股股东",
-      "summary": "海底捞创始人张勇转任颐海国际执行董事。12月15日晚，颐海国际控股有限公司（颐海国际，1579.HK）公告称，自当日起，张勇由非执行董事调任为执行董事，主要负责制定集团的整体发展策略、组织及人才发展，以及投资策略。公告显示，张勇与颐海国际签订了为期三年的服务合约，自2026年12月15日起生效。根据合约，张勇有权收取每年人民币1000万元的固定基本薪金。",
-      "url": "https://finance.eastmoney.com/a/202612163956241325.html",
-      "time": "2026-12-16 07:30:41",
-      "source": "澎湃新闻",
-      "tag": "中国"
-    },
-    {
-      "title": "史上首次 美联储、英国央行、欧洲央行、日本央行或同月加息",
+      "title": "日本央行本周或再加息25个基点年内加息次数将创37年来新高_滚动新闻",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKZmlBOGVIbWFnNFFDenIzTEJXQWxsbkhzdU9uYXlwdkFPQVRRVGhFZVVoSmFubVhLOUY5TThhd2Q4dUxOX3hhanc3c1dTeDZHTnFhdW81MVNZRWo4VXFuT0cycw?oc=5",
-      "time": "2026-12-16 00:20:20",
-      "source": "东方财富网",
-      "tag": "中国"
-    },
-    {
-      "title": "协鑫系“巨震”：旗下上市公司同日公告 实控人朱共山及协鑫集团被证监会立案",
-      "summary": "【协鑫系“巨震”：旗下上市公司同日公告 实控人朱共山及协鑫集团被证监会立案】12月15日晚间，协鑫系上市公司协鑫集成（002506.SZ）、协鑫能科（002015.SZ）先后公告，协鑫集团及实控人朱共山被证监会立案。",
-      "url": "https://finance.eastmoney.com/a/202612153956096322.html",
-      "time": "2026-12-16 00:15:15",
-      "source": "澎湃新闻",
-      "tag": "中国"
-    },
-    {
-      "title": "30年来首次！澳大利亚央行抛售黄金",
-      "summary": "【30年来首次！澳大利亚央行抛售黄金】全球央行黄金操作出现分化。澳大利亚央行完成近30年来首次黄金抛售，卖出36吨黄金以再平衡储备组合；与之对照，韩国央行时隔13年再度买入实物黄金。近日金价震荡，12月15日，现货黄金再次站上3700美元/盎司。机构认为，央行购金、美元信用等因素仍对中长期金价形成支撑。",
-      "url": "https://forex.eastmoney.com/a/202612153956117719.html",
-      "time": "2026-12-16 00:10:28",
-      "source": "券商中国",
-      "tag": "中国"
-    },
-    {
-      "title": "美国CPI、PPI环比双双转负！PPI五个月来首度下跌，大摩“逢低买入”呼声渐起 港美股资讯",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmWFJub2FQVnVDMVBRODE3UmY4eUdwYXJVQzRZQzRRZC03N3JPbGdkVVp6eWpoY29wLWljOVgtYWNMVHhST3JHTnRiblo4YVA4NWFCZ0pyWVA4d25TR0JIRXl3?oc=5",
-      "time": "2026-12-15 22:51:00",
-      "source": "华盛通",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sdVpXN2ZuRGozZGpmQ3d5eWYxNXM5RTdWZ01VQjdCUFFqZGx3MUt3enV2UTNrcHhuaVEtOGFzNWpydmFHalh6OXFWVVdrcEZDWnh0YkFUbTB1LUtLQ2tkZUV1cjc?oc=5",
+      "time": "2026-12-17 07:11:16",
+      "source": "证券之星",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "华盛早报｜美联储再放鹰“吓崩”美股！道指纳指年内转跌；黄仁勋回归后升幅尽失！英伟达股价腰斩；“大空头”点名看好京东、小米、美团等港美股资讯",
+      "title": "美联储加息预期助推八周连涨行情美元升至特朗普公布关税以来最高水平_滚动新闻_财经",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uakx2NS12RkpmYzNCQW1aRXczdDZ0MVY2MDBKVzNJMUNPOS03VTNlMFQ5VDRxVlpJWE1kUi1qX0NqTFhPUE1xMVZ1LWRFVTZMVlcyUEVVVFlWQXZKR2M1aVpn?oc=5",
-      "time": "2026-12-16 08:20:00",
-      "source": "www.hstong.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sMDdBZDVGeC14ZjVyTkFJZEo4ZEJOb25fR2FFOElVZXJrTEhWbk5oNTl3ajB1T1lqUlFxV3RYdXBXUlN1S2k0cHlfNXZ6ZEtWRVJTTGp1UXZ6bUMwTFcyVg?oc=5",
+      "time": "2026-12-17 06:00:00",
+      "source": "证券之星",
       "tag": "美国"
     },
     {
-      "title": "特朗普称中美同意延长暂停关税期限，中方回应",
+      "title": "特朗普关税压力下，加拿大墨西哥巴西启动三边合作框架",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlQnhEVkVUV0NiSDNBbGJRZGtxd3dxZHFtVHhPRGlsUWVMUHpIMlNQUGQwbWszYlFPWlRzUktPOS1sTGdPZkM4X0RIeHNMZ1VrNGNaYkZBVEZGbDVCQ3hmeWlEa1BEdk0?oc=5",
-      "time": "2026-12-15 18:38:00",
-      "source": "中国青年网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtTURuNThVQl9uc1J1S1ZyaldaZmxxVGg0c09LdnV0VHRmNC01QndaVkMtSzZpYUprbmlndmZidmFXcGdvZHF1dkNOczlTRjY5S0p1QVJnTm9NQQ?oc=5",
+      "time": "2026-12-16 15:32:00",
+      "source": "上观新闻",
       "tag": "美国"
     },
     {
-      "title": "以关税施压换取让步：特朗普G20期间与越南印度达成贸易安排",
+      "title": "贝森特炮轰美联储粗暴加息：缺乏前瞻思维 是美股抛售推手之一",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByNjNFQzdVZC1MaHAyazUyUzBMeU9ZU0ZhUEFqYk1fNE03M05HdG9zbGk0R19nYUtoeFVoWTBwb1VRRXFMa29XcUdnYjVYWG9YY1VFcUFlMXFpaEJNOE9sVw?oc=5",
-      "time": "2026-12-15 18:35:58",
-      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12dmVvcmRWQ3ZUZEphMmlRMzhjQzdOTW1vdDdzWkxtRVRSd3ZZZEdSSnU0OTNnLS1EY01QTTN3SHhWU21wTk54Yw?oc=5",
+      "time": "2026-12-16 11:22:00",
+      "source": "财联社",
       "tag": "美国"
     }
   ],
