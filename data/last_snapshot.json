@@ -1,143 +1,161 @@
 {
-  "generated_at": "2026-12-18T08:48:05.527013+08:00",
+  "generated_at": "2026-12-19T08:47:54.981654+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3614.12,
-      "change_pct": -0.05,
+      "value": 3619.74,
+      "change_pct": 0.1,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10813.23,
-      "change_pct": 0.0,
+      "value": 10722.55,
+      "change_pct": -0.84,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2366.47,
-      "change_pct": 0.0,
+      "value": 2338.39,
+      "change_pct": -1.19,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3989.78,
-      "change_pct": -0.07,
+      "value": 3990.7,
+      "change_pct": -0.05,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 21872.67,
-      "change_pct": -0.38,
+      "value": 22006.64,
+      "change_pct": 0.61,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7196.6,
-      "change_pct": 3.19,
+      "value": 7301.33,
+      "change_pct": 1.46,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 48973.79,
-      "change_pct": 2.21,
+      "value": 49574.63,
+      "change_pct": 1.23,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 24420.18,
-      "change_pct": 4.14,
+      "value": 24888.18,
+      "change_pct": 1.92,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.7108,
-      "change_pct": -0.04,
+      "value": 6.7122,
+      "change_pct": -0.02,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0728,
-      "change_pct": 0.03,
+      "value": 1.0667,
+      "change_pct": -0.54,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.5255,
-      "change_pct": 0.0,
+      "value": 161.8003,
+      "change_pct": 0.17,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 106.05,
-      "change_pct": -0.02,
+      "value": 106.44,
+      "change_pct": 0.35,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 80.59,
-      "change_pct": -0.4,
+      "value": 81.05,
+      "change_pct": 0.17,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3710.9,
-      "change_pct": -0.63,
+      "value": 3675.1,
+      "change_pct": -1.59,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 43.44,
-      "change_pct": -0.64,
+      "value": 43.105,
+      "change_pct": -1.41,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.48,
-      "change_pct": -0.02,
+      "value": 5.4665,
+      "change_pct": -0.26,
       "decimals": 3
     }
   ],
   "sectors": [
     {
-      "name": "磨具磨料",
-      "change_pct": 1.51,
-      "net_inflow_yi": null,
+      "name": "水产饲料",
+      "change_pct": 5.1,
+      "net_inflow_yi": 1.37540185,
       "kind": "领涨"
     },
     {
-      "name": "热力服务",
-      "change_pct": 1.5,
-      "net_inflow_yi": null,
+      "name": "自然景区",
+      "change_pct": 2.87,
+      "net_inflow_yi": 3.04007379,
       "kind": "领涨"
     },
     {
-      "name": "综合乘用车",
-      "change_pct": 1.38,
-      "net_inflow_yi": null,
+      "name": "电商服务",
+      "change_pct": 2.12,
+      "net_inflow_yi": 0.81013644,
       "kind": "领涨"
     },
     {
-      "name": "百货",
-      "change_pct": 1.36,
-      "net_inflow_yi": null,
+      "name": "其他饰品",
+      "change_pct": 1.99,
+      "net_inflow_yi": -0.01137278,
       "kind": "领涨"
+    },
+    {
+      "name": "疫苗",
+      "change_pct": -2.95,
+      "net_inflow_yi": -0.02100065,
+      "kind": "领跌"
+    },
+    {
+      "name": "机器人",
+      "change_pct": -2.93,
+      "net_inflow_yi": -11.04261072,
+      "kind": "领跌"
+    },
+    {
+      "name": "其他黑色家电",
+      "change_pct": -2.88,
+      "net_inflow_yi": -0.4972661,
+      "kind": "领跌"
     }
   ],
   "china": [
@@ -185,10 +203,10 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 4.99,
+      "value": 4.98,
       "unit": "%",
-      "period": "2026-12-17",
-      "prev_value": 4.9,
+      "period": "2026-12-18",
+      "prev_value": 4.99,
       "source": "美国财政部",
       "decimals": 2,
       "change_unit": "bp"
@@ -196,115 +214,113 @@
   ],
   "news": [
     {
-      "title": "日本国债下跌 市场普遍预计日本央行将加息",
-      "summary": "日本央行会议结果将于今日公布，日本国债价格在结果公布前的东京市场前市下跌。日本10年期国债收益率上升6个基点至2.715%。日本30年期国债收益率上升7个基点至3.950%。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkephqs6037165.shtml",
-      "time": "2026-12-18 08:46:45",
-      "source": "环球市场播报",
+      "title": "日本央行年内三次加息 为何还救不了日元？",
+      "summary": "【日本央行年内三次加息 为何还救不了日元？】12月18日，日本央行宣布把政策利率从1.25%提高至1.5%。这是自1995年以来约31年来的最高水平。这也是日本37年来首次在一年内进行三次加息，但内容似乎没有形式那么亮眼。但市场似乎并没有给予更多正面评价。在11月底，植田就在公开场合暗示了12月会加息，但伴随他的话音一起落地的，却是日元的继续贬值——再度跌回到1美元兑换160日元以下。",
+      "url": "https://forex.eastmoney.com/a/202612193959514425.html",
+      "time": "2026-12-19 08:26:00",
+      "source": "21世纪经济报道",
       "tag": "中国"
     },
     {
-      "title": "中信证券将于2027年2月2日派发2026年中期股息每10股4.27元",
-      "summary": "中信证券（06030）发布公告，该公司将于2027年2月2日派发截至2026年12月31日止六个月的中期股息每10股4.27元人民币。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-18/doc-inkephqs6031221.shtml",
-      "time": "2026-12-18 08:40:07",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "日本10年期国债收益率在日本央行决议前上涨6个基点",
-      "summary": "12月18日，在日本央行公布利率决议前，日本国债收益率上行。日本10年期国债收益率上涨6个基点至2.715%，为12月7日以来最高；30年期国债收益率上涨7.0个基点至3.950%。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0746150.shtml",
-      "time": "2026-12-18 08:33:47",
-      "source": "环球市场播报",
-      "tag": "中国"
-    },
-    {
-      "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+      "title": "全球央行“各行其道”",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56bWgyUTBGalN4d21mMC0tMjJJVlJaUkZfSnZwT09RLXZvcWRzV0NxaUdzakd1bjdXYUh2aTZZYi0zQ21TMUtNRzZkekllLXNfQTducmxuc3hWTXMyaVI2MUtGZGZNN2lyejRDWTh2M1pHdw?oc=5",
-      "time": "2026-12-18 08:26:51",
-      "source": "上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5dzd4VEZJeEpxVE5sNW5MamUtOXI0akRlM0dqUzJaYjc4V2FhdmJ0c3BvRXlJWXhrNzhfYlkxZEFYcUJCVlVQRFQ1cUtIc19pd25VUFlLY3RWaHpZMUt4Rg?oc=5",
+      "time": "2026-12-19 07:20:51",
+      "source": "同花顺财经",
       "tag": "中国"
     },
     {
-      "title": "日本央行今日加息几成定局植田和男表态牵动股债汇_滚动新闻_财经",
+      "title": "涉嫌信披违法违规！这家公司遭证监会立案",
+      "summary": "12月18日，艾布鲁公告，公司收到中国证监会《立案告知书》，因公司涉嫌信息披露违法违规，中国证监会决定对公司立案。公告表示，立案调查期间，公司将积极配合中国证监会的调查工作，并严格按照规定履行信息披露义务。截至本公告披露日，公司董事和高级管理人员均正常履职，上述事项不会对公司生产经营产生重大影响。截至12月18日，艾布鲁报12.46元/股，总市值约为28亿元。",
+      "url": "https://finance.eastmoney.com/a/202612193959517526.html",
+      "time": "2026-12-19 07:19:00",
+      "source": "券商中国",
+      "tag": "中国"
+    },
+    {
+      "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NNE95NHU2WXdNRUdCaGg5MjlwV2VPWFZEd2VJeFJLZ2ZscjRGSnJ6VmJZWWN2MXJwRENBQlpqV0loSlFtNUdwWG9HTXdSRGVsdk5vN255cnNKX2dzeVp6Mg?oc=5",
-      "time": "2026-12-18 08:26:09",
-      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX09lQVFXTTUwakhFMm5Tc2QtUUJVZDJ4MC1BNzdMejNtdDBta1d4VVd3YzBPT1pZTFNpR0Q2c0hwTEgxMS1ZYW9KX2laREk1M0lJQmdJaFczbTRuQ3V6bGM4YVB4SGMxYnhtQnYtT182NTBzMmcxZGF4Z2FRc0pfREZvZzdQbWJ6MkF1eEUyaVZocWNJ?oc=5",
+      "time": "2026-12-19 07:17:53",
+      "source": "新浪财经",
       "tag": "中国"
     },
     {
-      "title": "历史规律显示日本央行可能于东京时间中午12:12左右公布利率决定",
-      "summary": "如果历史规律可供参考，日本央行很可能在东京时间中午过后不久公布其利率决定。据分析，自2023年4月植田和男出任行长以来，该央行公布决议的平均时间为中午12：12。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0739310.shtml",
-      "time": "2026-12-18 08:25:27",
+      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
+      "summary": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
+      "time": "2026-12-19 07:06:26",
       "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "A股热点前瞻丨多地拟出台支持政策稳地产；十三部门部署核技术应用产业",
-      "summary": "【A股热点前瞻】（1）十三部门部署核技术应用产业，新质生产力迎政策东风。（2）Moderna癌症疗法数据突破，mRNA肿瘤疫苗验证提速。（3）机器人产品标识码国标发布，一机一码规范产业发展。",
-      "url": "https://finance.eastmoney.com/a/202612183958593228.html",
-      "time": "2026-12-18 08:19:32",
-      "source": "东方财富研究中心",
-      "tag": "中国"
-    },
-    {
-      "title": "欧洲央行年内三度加息 明年又将如何面对多重挑战",
-      "summary": "文章来源：新华财经 新华财经法兰克福12月18日电（记者马悦然、尹亮）欧洲央行17日召开今年最后一次货币政策会议，决定将欧元区三大关键利率均上调25个基点...",
-      "url": "https://finance.sina.com.cn/money/bond/2026-12-18/doc-inkepaiq3216991.shtml",
-      "time": "2026-12-18 08:12:54",
-      "source": "市场资讯",
-      "tag": "中国"
-    },
-    {
-      "title": "美国人口增速放缓 72年来首次出现移民净流出",
-      "summary": "据美国统计局当地时间周四发布的数据，美国72年来首次出现移民净流出，即迁出美国的人数超过迁入的人数，导致美国整体人口增长率放缓。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkepahy0728501.shtml",
-      "time": "2026-12-18 08:12:11",
+      "title": "特朗普称贝森特与卢特尼克会面后达成“团结”",
+      "summary": "美国总统特朗普表示，财政部长斯科特·贝森特与商务部长霍华德·卢特尼克周五会面时达成了“团结一致”。 被问及对卢特尼克周四在国会听证会上多次归咎贝森特有何感受...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366978.shtml",
+      "time": "2026-12-19 06:39:02",
       "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "【财经分析】欧洲央行年内三度加息 明年又将如何面对多重挑战",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GQUdJRVhfNXF2aU50b3JidXpxV1lpYUdMVFFWZUdQd2E4WGlzWnBGMGhXcW5IZ09WTWktaXFzd3hDdFBQQUUyRm96SV91ekVnT21oR1VieUpKQ0dGZjBqdVJtZW9yemc?oc=5",
-      "time": "2026-12-18 08:12:00",
-      "source": "中国金融信息网",
+      "title": "英伟达披露黄仁勋复职前美国财长曾与董事会讨论安全问题",
+      "summary": "根据英伟达董事会致美国参议员Cory Booker的一封信，美国财政部长斯科特·贝森特曾在该公司权衡是否恢复黄仁勋首席执行官职务期间与董事会沟通。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0366747.shtml",
+      "time": "2026-12-19 06:38:33",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "美国债市：国债在节前清淡交投中基本持平 本周录得跌幅",
+      "summary": "美国国债在今年最后一个完整交易周的最后一个交易日收盘基本持平，本周跌幅大体维持。美股和能源价格上涨推动美债本周走低，10年期国债收益率一度逼近5%。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerfhw8925637.shtml",
+      "time": "2026-12-19 05:49:25",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "韩国总统李在明：政策独立性不能作为央行豁免搬迁的理由",
+      "summary": "韩国总统李在明发帖称，包括利率决策在内的韩国央行政策独立性，不能成为其豁免执行政府的公共机构搬迁政策的理由。他表示，韩国央行的独立性将得到充分保障。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyxw5718188.shtml",
+      "time": "2026-12-19 04:00:23",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "巴西计划在2027年发行新的人民币债券并回购外债",
+      "summary": "根据巴西国库周五发布的2027年借款计划，巴西计划2027年在中国市场新发行债券并回购外债，以加强在国际市场的存在并实现投资者群体多元化。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqyyy9032590.shtml",
+      "time": "2026-12-19 03:40:11",
+      "source": "环球市场播报",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "美联储大消息！贝森特突然发声",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbHJNUXZmYjk2N081Qm1HR2JXMGFlenUwOUVOSm9mZ1VQcklnZTJqY2k4YUhVei1HeV94OHRPYk9WSE9PbVROTklIeDR1OGJxZGVsSnJ6MkdHeGhjaWFTdHlubHg5NnhySW5JQmRSclhaV3ZCbktFdUxqeFlNRGhjVmdR?oc=5",
-      "time": "2026-12-18 08:10:18",
-      "source": "新浪网",
+      "title": "报告即将出炉 特朗普再度批评美联储理事库克",
+      "summary": "美国总统唐纳德·特朗普重申了想要解雇美联储理事莉萨·库克的想法。当被记者问及是否会解雇她时，特朗普表示“我想这么做”。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml",
+      "time": "2026-12-19 07:32:35",
+      "source": "环球市场播报",
       "tag": "美国"
     },
     {
-      "title": "施压升级？特朗普再次“开炮”：美联储应降息 对沃什感到失望！",
-      "summary": "文章来源：财联社 当地时间周四，美国总统特朗普再次对美联储加息表达不满，称他对美联储以及自己挑选的美联储主席凯文·沃什感到失望。",
-      "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-18/doc-inkepaiq3209355.shtml",
-      "time": "2026-12-18 07:56:19",
-      "source": "市场资讯",
+      "title": "特朗普召集贝森特和卢特尼克开会化解纷争 称会议成果是“团结”",
+      "summary": "美国总统唐纳德·特朗普表示，他周五与财政部长斯科特·贝森特和商务部长霍华德·卢特尼克举行了会晤，以化解英伟达芯片出口管控这一争议引发的内阁纷争。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerffy0382888.shtml",
+      "time": "2026-12-19 07:06:26",
+      "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "释疑｜“特朗普关税”下抓紧抱团，“决裂”两年的印加谈成了什么生意？",
+      "title": "美联储，突传大消息！特朗普：非常失望！",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLUVLYTkzUHVnQ1lRWDlfdmNvX2FURXdZeGdaQ2tYRWhCQU9XUHBCTmJFOC1XQmM1N1gtbzhjOTlOTlhSVXIzSXNoeVBvMEM4ekxha3ZSbU1EaXBycVoxRg?oc=5",
-      "time": "2026-12-18 07:15:54",
-      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TeUF5MDRaTUUwMU93NUhzZmtSWVhrSlRGSWpfaHVEaDFnMm5qVFhjY05EUGNIanloc0hKREVOMUlkNlZkaEZTZ1dwbm43OVczemhxY3lRNGRLOC1NcFRJeA?oc=5",
+      "time": "2026-12-18 17:59:00",
+      "source": "证券之星",
       "tag": "美国"
     }
   ],
   "warnings": [
-    "行业板块沿用上次成功数据",
-    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）",
-    "行业产业：板块行情本期未取到"
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
   ]
 }
