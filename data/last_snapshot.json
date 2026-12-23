@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-22T08:49:47.784872+08:00",
+  "generated_at": "2026-12-23T08:50:23.189940+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3624.26,
+      "value": 3603.05,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10833.03,
+      "value": 10621.37,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2365.32,
+      "value": 2284.84,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3987.46,
+      "value": 3956.5,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22214.8,
-      "change_pct": 0.95,
+      "value": 22230.68,
+      "change_pct": 0.07,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7349.16,
-      "change_pct": 0.66,
+      "value": 7318.07,
+      "change_pct": -0.42,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 49799.83,
-      "change_pct": 0.45,
+      "value": 49781.23,
+      "change_pct": -0.04,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 25017.28,
-      "change_pct": 0.52,
+      "value": 24745.98,
+      "change_pct": -1.08,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.7091,
-      "change_pct": 0.0,
+      "value": 6.7098,
+      "change_pct": -0.02,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0699,
-      "change_pct": 0.0,
+      "value": 1.0703,
+      "change_pct": 0.02,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.7585,
-      "change_pct": 0.06,
+      "value": 161.535,
+      "change_pct": -0.09,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 106.18,
-      "change_pct": 0.0,
+      "value": 106.1,
+      "change_pct": -0.04,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 81.79,
-      "change_pct": 0.15,
+      "value": 84.29,
+      "change_pct": -0.06,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3634.4,
-      "change_pct": -0.04,
+      "value": 3616.8,
+      "change_pct": 0.26,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 42.345,
-      "change_pct": 0.09,
+      "value": 41.705,
+      "change_pct": 0.87,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.49,
-      "change_pct": 0.14,
+      "value": 5.4865,
+      "change_pct": 0.6,
       "decimals": 3
     }
   ],
@@ -205,8 +205,8 @@
       "label": "美国10年期国债收益率",
       "value": 5.02,
       "unit": "%",
-      "period": "2026-12-21",
-      "prev_value": 4.98,
+      "period": "2026-12-22",
+      "prev_value": 5.02,
       "source": "美国财政部",
       "decimals": 2,
       "change_unit": "bp"
@@ -214,110 +214,110 @@
   ],
   "news": [
     {
-      "title": "A股热点前瞻丨美众议院通过芯片出口管制法案；新药首发定价机制落地",
-      "summary": "①美众议院通过芯片出口管制法案，国产替代逻辑再强化；②星舰助推器成功返回发射塔，“双回收”挑战进行中；③新药首发价格形成机制建立，源头创新价值兑现预期升温；④香港证监会连发三份网络安全通函，机构重申抗量子布局窗口；⑤DeepSeek将首次向普通用户收费，AI应用从抢用户转向算账单；⑥三星拟投20万亿韩元扩产HBM4E，2027年HBM均价或接近翻倍。",
-      "url": "https://finance.eastmoney.com/a/202612223960870697.html",
-      "time": "2026-12-22 08:44:23",
+      "title": "日本央行会议纪要：部分委员敦促迅速将利率调整至中性水平",
+      "summary": "日本央行10月政策会议记录显示，尽管央行当时维持基准利率不变，但部分委员认为随着潜在通胀率达到2%目标，有必要迅速将政策利率调整至中性水平。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamyv6851895.shtml",
+      "time": "2026-12-23 08:37:01",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "A股热点前瞻丨八部门发文鼓励民企参与国家重大项目；星舰成功实现“双回收”",
+      "summary": "①八部门鼓励民企参与国家重大项目，民间投资有望修复；②星舰首次实现“双回收”，火箭完全复用迈出关键一步；③阿里云公布后量子密码迁移规划，密码产业迎重构机遇；④MiniMax签约四家EDA企业，AI设计芯片提速；⑤小鹏Robotaxi正式面向公众开放，商业化或迎破局；⑥CAR-T服务价格项目纳入医保，创新药院内放量可期。",
+      "url": "https://finance.eastmoney.com/a/202612233961899163.html",
+      "time": "2026-12-23 08:35:46",
       "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢",
-      "summary": "随着全球首富马斯克和SpaceX兑现承诺，“特朗普账户”（TrumpAccounts）持有者已于周一开始收到SpaceX股票，比预期时间更早。所谓“特朗普账户”，是面向18岁以下儿童的税收优惠投资账户。对于2025年至2028年间出生的符合条件的美国公民，财政部还会提供1000美元的一次性种子存款。SpaceX上个月宣布，将向每一个活跃的“特朗普账户”捐赠一股公司A类普通股。",
-      "url": "https://finance.eastmoney.com/a/202612223960869216.html",
-      "time": "2026-12-22 08:39:32",
+      "title": "通胀已是最浅层威胁？全球央行明年将面临五大“夺命连环考”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiR3RfdHZmMkpJcXNxaXY1V05feTF2QmVINDhWWTJjTm50S1Q0Mi0tY0FlaFB6WG1sZG9OZlY2R1FSQ0paRXdrSw?oc=5",
+      "time": "2026-12-23 08:21:00",
       "source": "财联社",
       "tag": "中国"
     },
     {
-      "title": "12月22日投资日历 | 预期“高中签”新股宇隆科技今日申购",
-      "summary": "【12月22日投资日历】（1）今日新股申购：宇隆科技。（2）美国公布至12月5日当周ADP就业人数周度变动（小非农）。（3）澳洲联储公布12月货币政策会议纪要。",
-      "url": "https://finance.eastmoney.com/a/202612223960817383.html",
-      "time": "2026-12-22 08:04:24",
+      "title": "澳大利亚楼市跌跌不休 亏本卖房者越来越多",
+      "summary": "澳大利亚房地产市场持续大跌，住宅和公寓价值大幅缩水，越来越多的澳大利亚人不得不亏本出售房产。 根据房地产咨询公司Cotality的报告，截至9月的三个月里...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1593247.shtml",
+      "time": "2026-12-23 08:08:39",
+      "source": "环球市场播报",
+      "tag": "中国"
+    },
+    {
+      "title": "GPT-Ada“炸场” 具身智能步入落地前夜(附股)",
+      "summary": "【GPT-Ada“炸场” 具身智能步入落地前夜(附股)】从SuperSONIC到GPT-Ada，海外模型侧密集“出牌”，机器人大脑一周内迎来两次能力跃升，叠加工信部等九部门印发人形机器人产业标准体系建设指南，技术与政策催化再度同频。",
+      "url": "https://finance.eastmoney.com/a/202612233961745169.html",
+      "time": "2026-12-23 07:43:39",
       "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "景旺电子拟发行不超过45.19亿元的A股可转债",
-      "summary": "景旺电子（03228）公布，公司拟向上海证券交易所申请，在中国境内向不特定对象发行募集资金总额不超过人民币45.19亿元的A股可转债。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-22/doc-inkeyatx7319930.shtml",
-      "time": "2026-12-22 07:45:48",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "海外观察：美国2026年11月CPI数据：除住房外，核心通胀整体降温_宏观研究_研报",
+      "title": "事关房贷，央行最新公布",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EOUE4UEZTbThSMEQ4aDNGbloxOXdORTBsenVxQjBjWFpLUmtRT2t4VE16OWFWRnlLY09lRWR5QWxUbVE1elotZ0RhSlp5d2djelJxYjBGSS00UlJSS0Nrelln?oc=5",
-      "time": "2026-12-22 07:44:00",
-      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tNHZCQy1EbTZGQW1ndkJtV3lBcXdETVJwYUlSZjJYWDU0cS1nM3Zrdnp0S2ltQlUyeTRKWGlUNlpTREVsYTIyemFmNGFFZjVWS2FNRHBNZGUtaTF0bGxuVjBGMnhHeG1jX1FIUkNSYUQzZw?oc=5",
+      "time": "2026-12-23 03:08:00",
+      "source": "新浪网",
       "tag": "中国"
     },
     {
-      "title": "央行换帅易，提振欧洲经济难",
+      "title": "欧洲央行吁民众备现金 防范网络攻击风险",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzZBX2xBX1NGak9MQ3JiVFE0Rms3MmE2V1hybm4zZDBqeGpmanNoYnBncFp0X2EtRk5UVFRtckdha1Y0NXRZZFh4MmlkcVczSGtOWHROYUZfRzYybVR1WHNISG9UejE0Z1N6WkdKMDBzeTlac2ozd0t5ZVh3QkE5YUx0T2VLQ3VS?oc=5",
-      "time": "2026-12-22 06:13:00",
-      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOd0xWZTVOVTV1QXdMaFYxYjNncWdtWUI5WExGZVlaNmdreHNQLTZxUVlESFl4VG9FNjRGamZUbzVOMXZBZUpwRXQtQm5sYlNiOC1hQXJkTXNrYV9PbnRuNE5ZZXJuZWU2dWZiYmwtbVk2SklPM1JrMjYxODZlTEpXWGU4MGlxamREMVNLTHg1SnhhSmY4cTIxTFZuVzZqdTIycTlYZVpETnZrZ2ZOOGVEYUR5NzExakk5aUd6MmNyN293RGNtejZDSnBYRXlsSW9xSHBIa3lyLUZHdm9aYlFMZG96QnpQeUY3TDVSNnBzZUhMOUpuU25rUFExWmc2ZHNNalo2RnVrTFJXSlNPbzBzWGRGSWx4V1hKeHpYUkI4U0hnSzlmbUxJNjhXYlVDYTFNVHQ4Vld5bDE?oc=5",
+      "time": "2026-12-22 22:03:43",
+      "source": "RFI",
       "tag": "中国"
     },
     {
-      "title": "高盛预判：日本央行明年3月和6月加息，但美日利差难以快速收窄",
+      "title": "央行将于12月25日发行2027年贺岁金银纪念币一套",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WMC1BdVB0elRzSFhsWFFveEVBd1RqNk9mZWs2RFduMVFxQzhNeFc0Y2lZeUNMckwxdUhxWEVrRW05bmJNT1MyWg?oc=5",
-      "time": "2026-12-22 06:04:12",
-      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUZ3Zy1CdE4yYm5kSHo0MUk2dlJDUVFTRm1TRU1HNFA4QjJkeXNWLWdWYlFLLVducDhVUGdjV215bHQySEhOSzZGUUdOandfZGNfbkp6TjJnenJ3YncxVjZrUllCeDBNNlpMWlpfR0FjZ0JqVVFNeGpaSm1yaWRuODdtaTlVTGlGVktV?oc=5",
+      "time": "2026-12-22 21:27:48",
+      "source": "新浪财经",
       "tag": "中国"
     },
     {
-      "title": "12月22日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-      "summary": "12月22日(星期二)，今日报刊头条主要内容精华如下：中国证券报香港证监会、港交所纷纷发声事关网络安全12月21日，香港证监会发文称，近期，经纪行及涉及虚拟资产相关业务的持牌机构，网络安全事故有所增加，涉及未经授权的证券交易、虚拟资产提取，以及交易系统和客户账户遭入侵等情况。",
-      "url": "https://finance.eastmoney.com/a/202612223960604857.html",
-      "time": "2026-12-22 06:03:58",
-      "source": "东方财富研究中心",
-      "tag": "中国"
-    },
-    {
-      "title": "东方财富财经早餐 12月22日周二",
-      "summary": "【东方财富财经早餐 12月22日周二】1、国家发改委：把实施扩大内需战略和就业优先战略摆在突出位置，加力稳就业、稳企业、稳市场、稳预期。2、美方通过新立法，旨在限制中方进一步获得先进科技，外交部回应：将采取坚决措施。3、DeepSeek将首次向普通用户收费，但不是包月。",
-      "url": "https://finance.eastmoney.com/a/202612213960552625.html",
-      "time": "2026-12-22 06:00:41",
-      "source": "东方财富Choice数据",
-      "tag": "中国"
-    },
-    {
-      "title": "AI放大网络攻击威胁 金融行业警铃大作！加央行官员直呼囤现金",
+      "title": "央行征信中心：警惕金融机构对征信系统的过度依赖",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91c0VjOVgzUmFMYTdtSm1zNHFTVmVoT1dvd3c3WTg4YUxhVFpCZGpqbFFKZ3BuUjYzZmxTcVlfbG9fd1dsQm5jMA?oc=5",
-      "time": "2026-12-22 05:30:43",
-      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wV0VYZUVQYkhhYXNRMEFMR2t5VXdKSlpqRk5FemRLT3ZMeExQSWFMbE80bU12S0UtUnA2SHhXUnl5amJsR0VHWHJhN0NpSkxib0hJUkZjR3VRQ0lBRWhFbi1R?oc=5",
+      "time": "2026-12-22 16:17:00",
+      "source": "财新",
+      "tag": "中国"
+    },
+    {
+      "title": "全球货币政策再迎变局 美元强势还能持续多久？",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdE1ibVJfTFk3LVFnbThPbU51NU9qX0M2T0M5a2Y5UWNkRHRBcl9hVDA0NGtOVHFMeXlSWkVVQUlLVllqckNTaE1vX3gzR09xZUNHcGdXV3JSTzcyZ1NVSjQyb3VuaDgyU2liLUlRU1o0Z2VFX1VPMHFwMzctZ0VEU2FyNFJCTENrQUpnaw?oc=5",
+      "time": "2026-12-22 15:44:00",
+      "source": "21财经",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "美联储，大消息！特朗普喊话！",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSmY0bVRfVDBhZ1VTck1OSms1Mm1hVFF5UFFSZFhtdE1jVnIzLTFZTEV4ZWkwVy1oa3FaVlN4OXAwV2ZfSmdMVDh2TmlzdFFvTVRxOFAyZW1nZ0dP?oc=5",
-      "time": "2026-12-22 07:36:00",
-      "source": "证券时报",
-      "tag": "美国"
-    },
-    {
-      "title": "美国众议院通过芯片出口管制法案 已送交特朗普",
-      "summary": "【美国众议院通过芯片出口管制法案 已送交特朗普】美国众议院以331票全票通过一项全面的芯片出口管制法案。该法案已送交美国总统特朗普，白宫尚未立即回应特朗普是否计划签署。",
-      "url": "https://finance.eastmoney.com/a/202612223960662058.html",
-      "time": "2026-12-22 07:34:01",
+      "title": "黄仁勋：英伟达启动紧急接班机制 对于值得信赖的合作伙伴仍将出售芯片",
+      "summary": "【黄仁勋：英伟达启动紧急接班机制 对于值得信赖的合作伙伴仍将出售芯片】12月23日路透社报道，英伟达（NVDA.US）首席执行官黄仁勋表示，他与董事会组建了一个临时运营管理团队，以便在他突然无法继续领导公司时接手工作。在上月领导层动荡后，此举旨在加强接班规划。",
+      "url": "https://finance.eastmoney.com/a/202612233961896626.html",
+      "time": "2026-12-23 08:27:39",
       "source": "财闻",
-      "tag": "美国"
+      "tag": ""
     },
     {
-      "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
-      "summary": "【黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算】“I'mallin（我会全力以赴）”，英伟达CEO黄仁勋用这句话，为写给员工的年终信收尾。他在信中重申新一代AI平台VeraRubin已全面投产，还提到2027年的两个项目：集装箱式AI数据中心和太空AI计算系统。据媒体当地时间12月21日报道，AI芯片巨头英伟达CEO黄仁勋当天向员工发出年终信，就近期风波致歉，回顾公司今年的成果，并为来年鼓舞士气。",
-      "url": "https://finance.eastmoney.com/a/202612223960602778.html",
-      "time": "2026-12-22 04:43:20",
+      "title": "租芯片更赚？黄仁勋回归后首次受访：将打造全球最大经常性收入业务之一",
+      "summary": "【租芯片更赚？黄仁勋回归后首次受访：将打造全球最大经常性收入业务之一】英伟达首席执行官黄仁勋周二参加了一档播客节目，这是他上月复职以来首次接受采访。在此次访谈中，黄仁勋谈到，公司计划将硬件租赁给某些区域性云提供商。他表示，这样做的好处是，“如果我们拥有该资产，我们将在其整个生命周期内，准确掌握该资产在物理和数字层面的具体位置。”",
+      "url": "https://finance.eastmoney.com/a/202612233961894588.html",
+      "time": "2026-12-23 08:20:00",
       "source": "财联社",
       "tag": ""
+    },
+    {
+      "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
+      "summary": "美股期货在亚洲交易时段上涨，从纽约时段的跌势中反弹，媒体报道称特朗普对美国国会通过的芯片出口管制法案持保留意见。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1576413.shtml",
+      "time": "2026-12-23 07:49:34",
+      "source": "环球市场播报",
+      "tag": "美国"
     }
   ],
   "warnings": [
