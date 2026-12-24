@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-23T08:50:23.189940+08:00",
+  "generated_at": "2026-12-24T08:49:08.719160+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3603.05,
+      "value": 3578.59,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10621.37,
+      "value": 10437.29,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2284.84,
+      "value": 2227.33,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3956.5,
+      "value": 3929.45,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22230.68,
-      "change_pct": 0.07,
+      "value": 22593.49,
+      "change_pct": 1.63,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7318.07,
-      "change_pct": -0.42,
+      "value": 7378.44,
+      "change_pct": 0.82,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 49781.23,
-      "change_pct": -0.04,
+      "value": 50106.46,
+      "change_pct": 0.65,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 24745.98,
-      "change_pct": -1.08,
+      "value": 25028.96,
+      "change_pct": 1.14,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.7098,
-      "change_pct": -0.02,
+      "value": 6.7087,
+      "change_pct": -0.01,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0703,
-      "change_pct": 0.02,
+      "value": 1.0675,
+      "change_pct": -0.01,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.535,
-      "change_pct": -0.09,
+      "value": 161.7338,
+      "change_pct": -0.06,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 106.1,
-      "change_pct": -0.04,
+      "value": 106.33,
+      "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 84.29,
-      "change_pct": -0.06,
+      "value": 81.19,
+      "change_pct": -0.12,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3616.8,
-      "change_pct": 0.26,
+      "value": 3630.8,
+      "change_pct": 0.34,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 41.705,
-      "change_pct": 0.87,
+      "value": 42.175,
+      "change_pct": 0.88,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.4865,
-      "change_pct": 0.6,
+      "value": 5.495,
+      "change_pct": 0.43,
       "decimals": 3
     }
   ],
@@ -203,9 +203,9 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 5.02,
+      "value": 5.03,
       "unit": "%",
-      "period": "2026-12-22",
+      "period": "2026-12-23",
       "prev_value": 5.02,
       "source": "美国财政部",
       "decimals": 2,
@@ -214,109 +214,109 @@
   ],
   "news": [
     {
-      "title": "日本央行会议纪要：部分委员敦促迅速将利率调整至中性水平",
-      "summary": "日本央行10月政策会议记录显示，尽管央行当时维持基准利率不变，但部分委员认为随着潜在通胀率达到2%目标，有必要迅速将政策利率调整至中性水平。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamyv6851895.shtml",
-      "time": "2026-12-23 08:37:01",
+      "title": "剑桥科技根据2024年股票期权激励计划发行合计746.17万股A股",
+      "summary": "剑桥科技（06166）发布公告，于2026年12月22日根据2024年股票期权激励计划发行合计746.17万股A股。",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-24/doc-inkfevhr7079204.shtml",
+      "time": "2026-12-24 08:49:32",
+      "source": "新浪港股",
+      "tag": "中国"
+    },
+    {
+      "title": "日本11月服务业PPI同比上涨3.7%",
+      "summary": "周四公布的数据显示，11月份日本服务业通胀的一项关键指标仍处于高位；由于企业持续面临货运和劳动力成本上升的压力，日本央行仍面临继续加息的压力。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfevhr7065373.shtml",
+      "time": "2026-12-24 08:33:42",
       "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "A股热点前瞻丨八部门发文鼓励民企参与国家重大项目；星舰成功实现“双回收”",
-      "summary": "①八部门鼓励民企参与国家重大项目，民间投资有望修复；②星舰首次实现“双回收”，火箭完全复用迈出关键一步；③阿里云公布后量子密码迁移规划，密码产业迎重构机遇；④MiniMax签约四家EDA企业，AI设计芯片提速；⑤小鹏Robotaxi正式面向公众开放，商业化或迎破局；⑥CAR-T服务价格项目纳入医保，创新药院内放量可期。",
-      "url": "https://finance.eastmoney.com/a/202612233961899163.html",
-      "time": "2026-12-23 08:35:46",
+      "title": "A股热点前瞻丨两部门印发数据赋能服务业扩能提质通知；SpaceX拟2500亿美元采购英伟达芯片",
+      "summary": "【A股热点前瞻】（1）两部门印发数据赋能服务业通知，数据要素价值化有望提速。（2）SpaceX拟大额采购英伟达芯片，算力链景气再获印证。（3）派拓网络披露AI攻击求助激增，AI安全需求加速释放。",
+      "url": "https://finance.eastmoney.com/a/202612243962945956.html",
+      "time": "2026-12-24 08:29:40",
       "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "通胀已是最浅层威胁？全球央行明年将面临五大“夺命连环考”",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiR3RfdHZmMkpJcXNxaXY1V05feTF2QmVINDhWWTJjTm50S1Q0Mi0tY0FlaFB6WG1sZG9OZlY2R1FSQ0paRXdrSw?oc=5",
-      "time": "2026-12-23 08:21:00",
-      "source": "财联社",
-      "tag": "中国"
-    },
-    {
-      "title": "澳大利亚楼市跌跌不休 亏本卖房者越来越多",
-      "summary": "澳大利亚房地产市场持续大跌，住宅和公寓价值大幅缩水，越来越多的澳大利亚人不得不亏本出售房产。 根据房地产咨询公司Cotality的报告，截至9月的三个月里...",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1593247.shtml",
-      "time": "2026-12-23 08:08:39",
+      "title": "日本11月关键服务业通胀指标维持高位",
+      "summary": "周四公布的数据显示，由于企业持续面临运费和劳动力成本上升，日本服务业通胀的一项关键指标在11月维持高位，令日本央行继续加息的压力不减。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfevhr7058832.shtml",
+      "time": "2026-12-24 08:26:15",
       "source": "环球市场播报",
       "tag": "中国"
     },
     {
-      "title": "GPT-Ada“炸场” 具身智能步入落地前夜(附股)",
-      "summary": "【GPT-Ada“炸场” 具身智能步入落地前夜(附股)】从SuperSONIC到GPT-Ada，海外模型侧密集“出牌”，机器人大脑一周内迎来两次能力跃升，叠加工信部等九部门印发人形机器人产业标准体系建设指南，技术与政策催化再度同频。",
-      "url": "https://finance.eastmoney.com/a/202612233961745169.html",
-      "time": "2026-12-23 07:43:39",
+      "title": "A股市值年终洗牌：长鑫科技空降、银行军团扩容、宁王跌出前十",
+      "summary": "【A股市值年终洗牌：长鑫科技空降、银行军团扩容、宁王跌出前十】截至12月23日收盘，A股总市值TOP20与年初相比出现明显更替：7月底上市多次登顶的长鑫科技位居第四，交通银行、美的集团新晋入列；宁德时代、工业富联等昔日热门赛道龙头大幅回撤，紫金矿业、比亚迪、中际旭创更是掉出榜单。",
+      "url": "https://finance.eastmoney.com/a/202612243962881088.html",
+      "time": "2026-12-24 07:56:27",
       "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "事关房贷，央行最新公布",
+      "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tNHZCQy1EbTZGQW1ndkJtV3lBcXdETVJwYUlSZjJYWDU0cS1nM3Zrdnp0S2ltQlUyeTRKWGlUNlpTREVsYTIyemFmNGFFZjVWS2FNRHBNZGUtaTF0bGxuVjBGMnhHeG1jX1FIUkNSYUQzZw?oc=5",
-      "time": "2026-12-23 03:08:00",
-      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iNnc0YlhmRk02QkhCUEVHejRCc014QjNPYzhZbDB0Mlk2V0JET2cwR2J6aHJMLWp4S2J4ZnMzNVZZMnFFd3V5Z0lJSmxuV1dfaDFqOGNEVjlJZXZ6ck95djN5NWY?oc=5",
+      "time": "2026-12-24 07:16:00",
+      "source": "新京报",
       "tag": "中国"
     },
     {
-      "title": "欧洲央行吁民众备现金 防范网络攻击风险",
+      "title": "韩国央行工会宣布与政府“全面开战” 上千员工集会抗议搬迁",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOd0xWZTVOVTV1QXdMaFYxYjNncWdtWUI5WExGZVlaNmdreHNQLTZxUVlESFl4VG9FNjRGamZUbzVOMXZBZUpwRXQtQm5sYlNiOC1hQXJkTXNrYV9PbnRuNE5ZZXJuZWU2dWZiYmwtbVk2SklPM1JrMjYxODZlTEpXWGU4MGlxamREMVNLTHg1SnhhSmY4cTIxTFZuVzZqdTIycTlYZVpETnZrZ2ZOOGVEYUR5NzExakk5aUd6MmNyN293RGNtejZDSnBYRXlsSW9xSHBIa3lyLUZHdm9aYlFMZG96QnpQeUY3TDVSNnBzZUhMOUpuU25rUFExWmc2ZHNNalo2RnVrTFJXSlNPbzBzWGRGSWx4V1hKeHpYUkI4U0hnSzlmbUxJNjhXYlVDYTFNVHQ4Vld5bDE?oc=5",
-      "time": "2026-12-22 22:03:43",
-      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CSVMyMWJBZko3NjBIOG0zNkZRbW9RdWk3Z1pfeEE0azBlSlFMdVlRYTZwRXdadFltM2x0dGprbmdYR040VTFhXzlVQTc4R0JNbmJZ?oc=5",
+      "time": "2026-12-24 06:47:22",
+      "source": "大河财立方",
       "tag": "中国"
     },
     {
-      "title": "央行将于12月25日发行2027年贺岁金银纪念币一套",
+      "title": "三菱日联逆势押注美联储明年转向降息预计两年期美债收益率将降至3.75%_滚动新闻_财经",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUZ3Zy1CdE4yYm5kSHo0MUk2dlJDUVFTRm1TRU1HNFA4QjJkeXNWLWdWYlFLLVducDhVUGdjV215bHQySEhOSzZGUUdOandfZGNfbkp6TjJnenJ3YncxVjZrUllCeDBNNlpMWlpfR0FjZ0JqVVFNeGpaSm1yaWRuODdtaTlVTGlGVktV?oc=5",
-      "time": "2026-12-22 21:27:48",
-      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ca1l5MWltX1N6WkhHSzZRUWw0eGQxM1VHdGE2bnNtcVFLVE1HMFMtRUd4NERPc3BNakZDWWQwcFRDLXRyS21CdkNRTjJ2OGZja3BCdFl1M2tqdDdlbGVBeA?oc=5",
+      "time": "2026-12-24 06:00:00",
+      "source": "证券之星",
       "tag": "中国"
     },
     {
-      "title": "央行征信中心：警惕金融机构对征信系统的过度依赖",
+      "title": "乌拉圭央行将基准利率上调25个基点，由6%升至6.25%_股市直击",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wV0VYZUVQYkhhYXNRMEFMR2t5VXdKSlpqRk5FemRLT3ZMeExQSWFMbE80bU12S0UtUnA2SHhXUnl5amJsR0VHWHJhN0NpSkxib0hJUkZjR3VRQ0lBRWhFbi1R?oc=5",
-      "time": "2026-12-22 16:17:00",
-      "source": "财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Hem9pT013UDR2MW5WdVViNlRVWTEtd01OTTZEdGJyM2xuRHdfUjQtUV9GMjlNY01fbXdXa0t1QThhbE1uWnRIenc3THUzSExETmgxbFBLQnNfWkJUSDl5cW1R?oc=5",
+      "time": "2026-12-24 04:16:48",
+      "source": "证券之星",
       "tag": "中国"
     },
     {
-      "title": "全球货币政策再迎变局 美元强势还能持续多久？",
+      "title": "174家机构将迁出首都圈，韩国央行工会宣布“全面开战”，还有人剃头抗议",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdE1ibVJfTFk3LVFnbThPbU51NU9qX0M2T0M5a2Y5UWNkRHRBcl9hVDA0NGtOVHFMeXlSWkVVQUlLVllqckNTaE1vX3gzR09xZUNHcGdXV3JSTzcyZ1NVSjQyb3VuaDgyU2liLUlRU1o0Z2VFX1VPMHFwMzctZ0VEU2FyNFJCTENrQUpnaw?oc=5",
-      "time": "2026-12-22 15:44:00",
-      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56dmFCel9faERFV0xOdVpud1MzamxpTGlvaE02MWZQMVNTX05VY1F5WUJBWVVTcHBnZ2RHYmpHQ3V1dWxWc0dVeFB3S21ha21TaWZGVlluTUFPc1FFeW53RmZkcHVoOHVab0pQMUpKNWZ0aWc?oc=5",
+      "time": "2026-12-24 04:01:00",
+      "source": "新浪军事",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "黄仁勋：英伟达启动紧急接班机制 对于值得信赖的合作伙伴仍将出售芯片",
-      "summary": "【黄仁勋：英伟达启动紧急接班机制 对于值得信赖的合作伙伴仍将出售芯片】12月23日路透社报道，英伟达（NVDA.US）首席执行官黄仁勋表示，他与董事会组建了一个临时运营管理团队，以便在他突然无法继续领导公司时接手工作。在上月领导层动荡后，此举旨在加强接班规划。",
-      "url": "https://finance.eastmoney.com/a/202612233961896626.html",
-      "time": "2026-12-23 08:27:39",
+      "title": "特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售",
+      "summary": "【特朗普：美国应仅限制向中国销售最先进芯片 其他芯片均可出售】美国总统特朗普向美国《华尔街日报》表示，美国应仅限制向中国销售英伟达的Blackwell芯片及未来的先进芯片，但应向中国出售其他所有芯片。特朗普并补充称，芯片出口法案“很可能引发大规模贸易冲突，甚至更糟的后果”。",
+      "url": "https://finance.eastmoney.com/a/202612243962944426.html",
+      "time": "2026-12-24 08:22:11",
       "source": "财闻",
+      "tag": "美国"
+    },
+    {
+      "title": "603221，拟跨界收购！风口再起，马斯克旗下脑机接口公司新动态（附股）",
+      "summary": "3天2板爱丽家居拟收购欧康诺92.27%股权。12月23日晚，爱丽家居（603221）公告，公司于12月23日与欧康诺及其八名股东签署了附条件生效的《股权收购协议》，拟以59973.7881万元的现金收购欧康诺1852.2361万元注册资本对应的股权（占注册资本总额的92.27%）。本次交易完成后，欧康诺将纳入合并报表范围，成为公司控股子公司。",
+      "url": "https://finance.eastmoney.com/a/202612243962822524.html",
+      "time": "2026-12-24 07:44:53",
+      "source": "数据宝",
       "tag": ""
     },
     {
-      "title": "租芯片更赚？黄仁勋回归后首次受访：将打造全球最大经常性收入业务之一",
-      "summary": "【租芯片更赚？黄仁勋回归后首次受访：将打造全球最大经常性收入业务之一】英伟达首席执行官黄仁勋周二参加了一档播客节目，这是他上月复职以来首次接受采访。在此次访谈中，黄仁勋谈到，公司计划将硬件租赁给某些区域性云提供商。他表示，这样做的好处是，“如果我们拥有该资产，我们将在其整个生命周期内，准确掌握该资产在物理和数字层面的具体位置。”",
-      "url": "https://finance.eastmoney.com/a/202612233961894588.html",
-      "time": "2026-12-23 08:20:00",
-      "source": "财联社",
-      "tag": ""
-    },
-    {
-      "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
-      "summary": "美股期货在亚洲交易时段上涨，从纽约时段的跌势中反弹，媒体报道称特朗普对美国国会通过的芯片出口管制法案持保留意见。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze1576413.shtml",
-      "time": "2026-12-23 07:49:34",
-      "source": "环球市场播报",
+      "title": "大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点",
+      "summary": "【大摩警告美国芯片出口管制新法案或冲击半导体设备行业 特朗普最终决定成市场关注焦点】摩根士丹利在12月22日发布的最新研究报告中指出，随着美国国会通过涉及半导体制造设备出口管制的MATCH法案，全球半导体设备行业面临新的政策不确定性。如果相关法案最终生效，并将浸没式深紫外光刻(DUV)设备纳入强制管制范围，半导体设备市场需求预期将面临显著下行风险。不过，考虑到后续政策执行仍存在调整空间，该行暂不急于下调相关业绩预测。",
+      "url": "https://stock.eastmoney.com/a/202612233962651996.html",
+      "time": "2026-12-24 06:36:30",
+      "source": "智通财经",
       "tag": "美国"
     }
   ],
