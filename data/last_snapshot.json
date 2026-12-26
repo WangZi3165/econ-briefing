@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-25T08:49:44.657769+08:00",
+  "generated_at": "2026-12-26T08:48:40.654614+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3583.57,
-      "change_pct": 0.0,
+      "value": 3557.74,
+      "change_pct": -0.72,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10478.06,
-      "change_pct": 0.0,
+      "value": 10310.05,
+      "change_pct": -1.6,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2238.04,
-      "change_pct": 0.0,
+      "value": 2189.33,
+      "change_pct": -2.18,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3929.41,
-      "change_pct": 0.0,
+      "value": 3902.84,
+      "change_pct": -0.68,
       "decimals": 2
     },
     {
@@ -60,29 +60,29 @@
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6828,
-      "change_pct": 0.04,
+      "value": 6.6841,
+      "change_pct": 0.06,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0705,
-      "change_pct": 0.27,
+      "value": 1.0729,
+      "change_pct": 0.22,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 161.948,
-      "change_pct": 0.07,
+      "value": 161.87,
+      "change_pct": -0.05,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 106.18,
-      "change_pct": 0.05,
+      "value": 105.96,
+      "change_pct": -0.16,
       "decimals": 2
     },
     {
@@ -116,45 +116,45 @@
   ],
   "sectors": [
     {
-      "name": "水产饲料",
-      "change_pct": 5.1,
-      "net_inflow_yi": 1.37540185,
+      "name": "稀土",
+      "change_pct": 5.12,
+      "net_inflow_yi": 11.63806304,
       "kind": "领涨"
     },
     {
-      "name": "自然景区",
-      "change_pct": 2.87,
-      "net_inflow_yi": 3.04007379,
+      "name": "纺织鞋类制造",
+      "change_pct": 3.45,
+      "net_inflow_yi": 0.14202815,
       "kind": "领涨"
     },
     {
-      "name": "电商服务",
-      "change_pct": 2.12,
-      "net_inflow_yi": 0.81013644,
+      "name": "保险Ⅲ",
+      "change_pct": 1.93,
+      "net_inflow_yi": -0.97426848,
       "kind": "领涨"
+    },
+    {
+      "name": "保险Ⅱ",
+      "change_pct": 1.93,
+      "net_inflow_yi": -0.97426848,
+      "kind": "领涨"
+    },
+    {
+      "name": "视频媒体",
+      "change_pct": -9.34,
+      "net_inflow_yi": -1.3859739,
+      "kind": "领跌"
+    },
+    {
+      "name": "其他数字媒体",
+      "change_pct": -8.15,
+      "net_inflow_yi": -1.7208727,
+      "kind": "领跌"
     },
     {
       "name": "其他饰品",
-      "change_pct": 1.99,
-      "net_inflow_yi": -0.01137278,
-      "kind": "领涨"
-    },
-    {
-      "name": "疫苗",
-      "change_pct": -2.95,
-      "net_inflow_yi": -0.02100065,
-      "kind": "领跌"
-    },
-    {
-      "name": "机器人",
-      "change_pct": -2.93,
-      "net_inflow_yi": -11.04261072,
-      "kind": "领跌"
-    },
-    {
-      "name": "其他黑色家电",
-      "change_pct": -2.88,
-      "net_inflow_yi": -0.4972661,
+      "change_pct": -8.12,
+      "net_inflow_yi": -0.10879467,
       "kind": "领跌"
     }
   ],
@@ -214,115 +214,113 @@
   ],
   "news": [
     {
-      "title": "东方证券：吉利汽车维持“买入”评级 目标价19.62港元",
-      "summary": "东方证券发布研报称，预测吉利汽车（00175）2026-2028年归母净利润分别为204.76、259.42、308.09亿元人民币，维持可比公司27年PE平均估值7倍，目标价16.80元人民币，19...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-25/doc-inkfhyfa0988212.shtml",
-      "time": "2026-12-25 08:49:56",
-      "source": "新浪港股",
+      "title": "证监会与央行、国资委等交流：加力发挥“国家队”稳市作用 谋划出台更多增量政策",
+      "summary": "证监会12月25日消息，近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。会谈中各方一致表示，资本市场事关经济发展大局。",
+      "url": "https://forex.eastmoney.com/a/202612263964720115.html",
+      "time": "2026-12-26 07:21:14",
+      "source": "中国证券报",
       "tag": "中国"
     },
     {
-      "title": "今日看点｜央行将开展2000亿元1年期MLF操作",
+      "title": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障",
+      "summary": "中国人民银行12月25日消息，近日召开的央行货币政策委员会2026年第四季度例会提出，维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。会议认为，今年以来宏观政策更加积极有为，货币政策保持适度宽松，为经济稳定增长、高质量发展创造适宜的货币金融环境。短端利率调控机制进一步完善，贷款利率定价基准改革有序推进，货币政策传导效率增强，社会融资成本低位运行。",
+      "url": "https://finance.eastmoney.com/a/202612263964720584.html",
+      "time": "2026-12-26 07:20:57",
+      "source": "中国证券报",
+      "tag": "中国"
+    },
+    {
+      "title": "2027年财政政策更加积极有效重点抓好十方面工作",
+      "summary": "本报讯（记者韩昱）据财政部消息，12月24日至25日，全国财政工作会议在北京召开。 会议强调，中央经济工作会议系统部署2027年经济工作...",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcet6707819.shtml",
+      "time": "2026-12-26 06:28:40",
+      "source": "证券日报",
+      "tag": "中国"
+    },
+    {
+      "title": "国际金价今年跌超16% 明年或将怎么走？",
+      "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？其实核心原因一句话就能概括：高利率环境下，持有黄金的机会成本太高了。中东紧张局势推高能源价格，加剧全球通胀黏性，促使多国央行维持偏紧的货币政策。",
+      "url": "https://finance.eastmoney.com/a/202612263964714589.html",
+      "time": "2026-12-26 06:20:53",
+      "source": "央视财经",
+      "tag": "中国"
+    },
+    {
+      "title": "Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元",
+      "summary": "【Meta新闻授权合同曝光 仅一家媒体的年费就超1亿元】《Entrepreneur》杂志出版商EntrepreneurMedia在与Meta的版权诉讼中披露了后者一份新闻授权合同的部分条款。原告于12月23日向美国加州北区联邦地区法院提交的文件显示，按照这份合同，Meta每年需向一家未具名的新闻机构支付1559万美元（约合人民币1.04亿元）的授权费。",
+      "url": "https://finance.eastmoney.com/a/202612263964699397.html",
+      "time": "2026-12-26 02:06:14",
+      "source": "财联社",
+      "tag": "中国"
+    },
+    {
+      "title": "关于债市，央行例会提及密切关注主要投资者的非理性交易行为！释放什么信号？",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41WWhLbktzSVdBY3N5UklJSDJ5VFpMMXNoUGVnOURWQkhUc0JoZjVZYjl3ZFhxT3lOZVRHcHdMZ0ppV3IwaC1penVoRnQ4MVhHXzJrSjJ1cEQ?oc=5",
-      "time": "2026-12-25 08:39:29",
-      "source": "经济观察网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tampCS1d0NGFmMk5hZmNuelhNcmFtZzhlNXY0SzBEa0dOVlFKZVY5T2gwRW1JSEpxN3FocDZrU21MRmI0MVRNXzhVbS1QUllVekpQT1BiUy0xb1BiYXBuekhCUklvQQ?oc=5",
+      "time": "2026-12-25 22:46:00",
+      "source": "每日经济新闻",
       "tag": "中国"
     },
     {
-      "title": "A股热点前瞻丨住建部部署明年努力稳住房地产市场；全国发电装机容量突破42亿千瓦",
-      "summary": "（1）住建部部署明年努力稳住房地产市场，政策预期再升温；（2）商务部将优化以旧换新机制，消费政策效能有望提升；（3）Anthropic新旗舰登顶多榜，模型降本提速AI应用；（4）全国发电装机容量突破42亿千瓦，绿电高增延续；（5）孟加拉国签约采购歼-10CE，军工出海添大单；（6）CAR-T明年起回输即可报销，创新药支付环境改善。",
-      "url": "https://finance.eastmoney.com/a/202612253963965057.html",
-      "time": "2026-12-25 08:35:22",
-      "source": "东方财富研究中心",
-      "tag": "中国"
-    },
-    {
-      "title": "央行证监会会谈定调汇金稳市 再贷款利率降至1%",
+      "title": "中国证监会与央行等将谋划出台更多增量政策",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RZlc1N2Y0a0lFcmRYZ0kwa2hWNHNJNGRfNElxSk5DUndKcXc1bXh4SXd4OHFMc0JlUjZqVFhmVmNmQ1NwQUpJQlZ4eTJKc1pnSFZ2bzVmcEFuZ2VHZTJ6bw?oc=5",
-      "time": "2026-12-25 08:18:33",
-      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tMEJzU0o4dTRZY2p4V3lHY3NJeWJHaHJKbms5SEdMRFUzYTFTaVBtZVpRVWtUNkpvVXl2b05Rc1B5SlllYTZZU3NVdlRBNmhnWlFoeEJmVGNnQ05NaS1TWDk5VUVKeFN1?oc=5",
+      "time": "2026-12-25 22:10:20",
+      "source": "中国新闻网",
       "tag": "中国"
     },
     {
-      "title": "东京通胀率超过3% 日本央行料继续沿加息轨道前行",
-      "summary": "东京通胀率升至今年以来最高水平，使日本央行有望继续沿着加息轨道前行。 日本总务省周五公布的数据显示，东京12月剔除生鲜食品的消费者价格指数（CPI）同比上涨3.1%...",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyft7213399.shtml",
-      "time": "2026-12-25 08:04:26",
-      "source": "环球市场播报",
-      "tag": "中国"
-    },
-    {
-      "title": "高分红“优等生” 这些被“错杀”！",
-      "summary": "部分高分红个股，年内被“错杀”。今年以来，A股市场冲高回落，科技股在三季度后全面回调。与此同时，素有高分红的银行板块，却走出长牛行情。据证券时报·数据宝统计，今年以来，合计有12只银行股股价在年内创出新高，占整个银行板块个股数量超1/4。银行股能走出长牛走势，与其长期高分红不无关系，2025年，整个银行板块合计分红近6500亿元，占A股全部公司分红超1/4。",
-      "url": "https://finance.eastmoney.com/a/202612253963919677.html",
-      "time": "2026-12-25 07:54:29",
-      "source": "数据宝",
-      "tag": "中国"
-    },
-    {
-      "title": "2027年有哪些纪念币上新？央行公布发行计划",
+      "title": "类平准基金和央行创新工具如何协同稳市？中证协向行业分享系统性研究",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2gwa3VTc3RLZVpiVTJpS1hMMHVuQlQ5OV9nMW0yYUlFRjRpUTBxNktkS0RFRVBxcUdXV0JUUklEa2U0eVV0azZBOENUQ1RWUnpfVXRQY1oxencwWTlraVhUYXVnS0hyclJoM1NNVFRsVmhZZjNWdFRLX3kyMEw1bkRR?oc=5",
-      "time": "2026-12-25 07:53:24",
-      "source": "杭州网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vcUZKb0FqbW1PZmw4UUQ1dEQzN3Ayd3ctazd1T3FUd2hvS2pNOWs0b2NMVk9sTHd1R3lWMmJFT01tNVdlZzRua2JYRkpJRG5uOUs5SU9acFN4dVhfS1ZudQ?oc=5",
+      "time": "2026-12-25 21:38:57",
+      "source": "ThePaper.cn",
       "tag": "中国"
     },
     {
-      "title": "东京通胀率突破3%，日本央行维持进一步加息轨道",
-      "summary": "东京通胀加速至今年以来最快水平，在近四十年来加息最密集的一年即将结束之际，这使日本央行继续保持进一步加息的轨道。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfr6613831.shtml",
-      "time": "2026-12-25 07:37:37",
-      "source": "环球市场播报",
-      "tag": "中国"
-    },
-    {
-      "title": "央行、证监会共同研究资本市场稳市工作；以色列或正筹划对伊朗军事行动｜21早新闻",
+      "title": "单张记名卡限额5000元！央行发布预付卡新规，明年6月1日起施行",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fZjNoTXdxNHBtVUN3OVVoOXpFc0FwV2haZDZwcXptblRfdHRseG9RZmhtOUtQZGtmYXQ3T0dIY3QtcXhDOWlGWmVQTHhWcFp5cXd3N0F4QVFHc2NkRkc3Nw?oc=5",
-      "time": "2026-12-25 07:27:59",
-      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uTXdXNVNJR2pmWDljRjhuLWxLaXJFRnV0UERCUW42Ujcya25IV1MyNndxUkJIT1ZjTVpUYUNIcFFDNDdKV1dMeVYzaktqazhwcnE3MG9kSkE4TW9mZ2wycERqSVE5bFlE?oc=5",
+      "time": "2026-12-25 21:08:00",
+      "source": "紫牛新闻",
       "tag": "中国"
     },
     {
-      "title": "央行证监会深入讨论完善资本市场稳市机制",
-      "summary": "◎记者 梁银妍 12月24日，中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方就共同推动用好支持资本市场两项工具，进一步优化中央汇金公司的类“平准基金”功能...",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-25/doc-inkfhyfr6608703.shtml",
-      "time": "2026-12-25 07:26:52",
-      "source": "上海证券报",
+      "title": "12月25日东方财富财经晚报（附新闻联播）",
+      "summary": "【12月25日东方财富财经晚报（附新闻联播）】1、证监会就资本市场改革发展稳定相关工作与央行、国资委、金融监管总局等交流。2、央行：维护金融市场稳定运行，完善资本市场稳市机制，提供充足流动性保障。3、外交部：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。",
+      "url": "https://finance.eastmoney.com/a/202612253964546879.html",
+      "time": "2026-12-25 21:00:00",
+      "source": "东方财富Choice数据",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "阿联酋投资者退出特朗普家族加密企业投资，将股份捐给慈善基金",
-      "summary": "据报道，一家与阿联酋高层官员有关联的公司，已退出了其在特朗普家族加密货币企业——世界自由金融公司（World Liberty Financial）——的投资。",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfa0929025.shtml",
-      "time": "2026-12-25 07:40:38",
-      "source": "环球市场播报",
+      "title": "美联储年终复盘：“沃什时代” 政策急转弯，明年怎么走？",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40VS1USEU3QkxKUFNLUGdsRmdwR0d0RG9zQkdNN2xxbWh4bUxfTWU3QURxMWpZVFFNRGV1RXRNdEN4eHVaTVFHQ05pYWhkM01pZmV5cVEyTl9VSUxkV19pY1JYRQ?oc=5",
+      "time": "2026-12-25 14:37:00",
+      "source": "国际金融报",
       "tag": "美国"
     },
     {
-      "title": "特朗普回应“在伊朗无人机发现英伟达芯片”",
-      "summary": "美国总统唐纳德·特朗普24日驳斥了有关伊朗无人机使用英伟达芯片的担忧，称这些武器造成的损害很小。当被问及《纽约时报》关于伊朗无人机中使用英伟达芯片的调查结果是否表明该公司或美国出口管制存在问题时，特朗普说：“嗯，如果是这样，那说明这些芯片不太好，因为它们没有造成多大损害。”“伊朗正在遭受重创。",
-      "url": "https://finance.eastmoney.com/a/202612253963737225.html",
-      "time": "2026-12-25 07:06:18",
-      "source": "中国新闻社",
+      "title": "美联储年终盘点：“沃什时代”大变革将至 2027年利率更难猜了？",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHbUI0dkczUkpvTUlwSEtibmhPTDNJaDNVZzN4MGxJWDJ6SXNDNWRIVjNNYmtaOXlBYUQtMkpBbTJQVEhRY2c2bw?oc=5",
+      "time": "2026-12-25 11:24:14",
+      "source": "财联社",
       "tag": "美国"
     },
     {
-      "title": "特朗普称不会否决芯片出口管制法案 “可能引发很多问题 但我还是会签”",
-      "summary": "尽管美国总统特朗普总统担心此举可能引发诸多问题，但他宣布将签署一项重要的出口管制法案，该法案将收紧先进计算机芯片的销售。“我认为这项法案可能会引发很多问题，但我还是会签署它。”特朗普周四告诉NBC新闻。“我不会否决它。”不过，特朗普仍然担心该法案“可能会引发大规模贸易战，甚至更糟”。“我们现在和中国的关系非常好，包括关税问题。",
-      "url": "https://finance.eastmoney.com/a/202612253963731840.html",
-      "time": "2026-12-25 06:42:00",
-      "source": "中国新闻社",
-      "tag": "美国"
+      "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
+      "summary": "【巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元】12月15日，伯克希尔·哈撒韦收到可口可乐派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。这是可口可乐今年最后一次派息。据报道，伯克希尔今年从可口可乐获得的现金股息合计8.48亿美元，平均每天约232万美元。",
+      "url": "https://finance.eastmoney.com/a/202612263964704286.html",
+      "time": "2026-12-26 08:10:03",
+      "source": "财联社",
+      "tag": ""
     }
   ],
   "warnings": [
-    "行业板块沿用上次成功数据",
-    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）",
-    "行业产业：板块行情本期未取到"
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
   ]
 }
