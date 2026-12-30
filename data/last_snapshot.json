@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-29T09:18:08.279521+08:00",
+  "generated_at": "2026-12-30T08:47:56.952017+08:00",
   "quotes": [
     {
       "group": "A股与港股",
       "label": "上证指数",
-      "value": 3553.67,
+      "value": 3562.46,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "深证成指",
-      "value": 10274.88,
+      "value": 10317.81,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "创业板指",
-      "value": 2194.4,
+      "value": 2199.48,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "沪深300",
-      "value": 3899.96,
+      "value": 3912.01,
       "change_pct": 0.0,
       "decimals": 2
     },
     {
       "group": "A股与港股",
       "label": "恒生指数",
-      "value": 22383.551,
-      "change_pct": 0.0,
+      "value": 22496.09,
+      "change_pct": 0.5,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "标普500",
-      "value": 7418.97,
-      "change_pct": -0.16,
+      "value": 7393.4,
+      "change_pct": -0.34,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "道琼斯",
-      "value": 50481.92,
-      "change_pct": -0.11,
+      "value": 50455.94,
+      "change_pct": -0.05,
       "decimals": 2
     },
     {
       "group": "隔夜美股",
       "label": "纳斯达克",
-      "value": 25090.63,
-      "change_pct": -0.38,
+      "value": 24936.33,
+      "change_pct": -0.61,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元兑离岸人民币",
-      "value": 6.6801,
-      "change_pct": -0.03,
+      "value": 6.6702,
+      "change_pct": -0.02,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "欧元兑美元",
-      "value": 1.0676,
-      "change_pct": 0.07,
+      "value": 1.063,
+      "change_pct": 0.05,
       "decimals": 4
     },
     {
       "group": "汇率",
       "label": "美元兑日元",
-      "value": 162.66,
-      "change_pct": -0.06,
+      "value": 162.738,
+      "change_pct": -0.01,
       "decimals": 2
     },
     {
       "group": "汇率",
       "label": "美元指数",
-      "value": 106.36,
-      "change_pct": -0.07,
+      "value": 106.76,
+      "change_pct": -0.03,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "WTI原油",
-      "value": 80.67,
-      "change_pct": 0.98,
+      "value": 78.68,
+      "change_pct": -0.32,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX黄金",
-      "value": 3624.5,
-      "change_pct": 0.59,
+      "value": 3556.6,
+      "change_pct": -0.21,
       "decimals": 1
     },
     {
       "group": "大宗商品",
       "label": "COMEX白银",
-      "value": 42.6,
-      "change_pct": 1.69,
+      "value": 41.365,
+      "change_pct": -0.26,
       "decimals": 2
     },
     {
       "group": "大宗商品",
       "label": "COMEX铜",
-      "value": 5.4955,
-      "change_pct": 0.77,
+      "value": 5.425,
+      "change_pct": -0.19,
       "decimals": 3
     }
   ],
@@ -185,9 +185,9 @@
   "us": [
     {
       "label": "美国10年期国债收益率",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "%",
-      "period": "2026-12-28",
+      "period": "2026-12-29",
       "prev_value": 5.04,
       "source": "美国财政部",
       "decimals": 2,
@@ -196,113 +196,115 @@
   ],
   "news": [
     {
-      "title": "美丽田园医疗健康附属公司认购2.7亿元理财产品",
-      "summary": "美丽田园医疗健康（02373）发布公告，2026年12月28日，为有效利用闲置资金，本公司通过奈瑞儿医疗器械及上海思妍丽实业向浦发银行认购总额为人民币2...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-29/doc-inkfuexq5680934.shtml",
-      "time": "2026-12-29 09:17:01",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "富瑞：比亚迪股份维持“持有”评级 H股目标价106港元",
-      "summary": "富瑞发布研报称，维持比亚迪股份（01211）“持有”评级，H股目标价106港元，A股（002594）目标价93元人民币。比亚迪股份于12月27日举行智能科技发布会...",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-29/doc-inkfuexm4775650.shtml",
-      "time": "2026-12-29 09:13:29",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "重庆钢铁股份获华宝投资拟增持1%至2%公司A股股份",
-      "summary": "重庆钢铁股份（01053）发布公告，本次增持主体为公司实际控制人中国宝武钢铁集团有限公司（中国宝武）的全资子公司华宝投资有限公司（华宝投资）。",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-29/doc-inkfuexn9798246.shtml",
-      "time": "2026-12-29 08:37:46",
-      "source": "新浪港股",
-      "tag": "中国"
-    },
-    {
-      "title": "A股热点前瞻丨人工智能法草案提请审议；美国对古巴发动精确打击",
-      "summary": "【A股热点前瞻】（1）人工智能法草案提请审议，AI治理迎顶层设计。（2）美国对古巴发动精确打击，国防军工关注度升温。（3）汽车行业“十五五”标准建设方案发布，智能化标准提速。",
-      "url": "https://finance.eastmoney.com/a/202612293966362997.html",
-      "time": "2026-12-29 08:26:15",
+      "title": "A股热点前瞻丨2027年“两新”政策发布；“人造太阳”核心测试装置取得新突破",
+      "summary": "【A股热点前瞻】（1）2027年“两新”政策发布，新购新能源、清洁机器人首入补贴。（2）磷化铟衬底半月涨超五成，光模块需求+反制预期放大稀缺定价。（3）公安部通报银企直联遭AI攻击，AI安全需求扩容。",
+      "url": "https://finance.eastmoney.com/a/202612303967535872.html",
+      "time": "2026-12-30 08:41:43",
       "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "明天操作 1天可赚4天息！2027年首份理财攻略请查收",
-      "summary": "据21财经雷达，2027年元旦假期临近，根据沪深北交易所安排，A股休市时间为2027年1月1日（星期五）至1月3日（星期日），1月4日（星期一）起照常开市。对于投资者而言，A股休市之际，可通过操作债券通用质押式回购逆回购（简称“通用回购逆回购”），实现人闲钱不闲。",
-      "url": "https://money.eastmoney.com/a/202612293966129198.html",
-      "time": "2026-12-29 07:00:19",
-      "source": "21世纪经济报道",
+      "title": "全球首次！6G技术取得新进展 多股明年业绩有望高增(附股)",
+      "summary": "【全球首次！6G技术取得新进展 多股明年业绩有望高增(附股)】6G承载网，刚刚跑通关键一棒，叠加工信部明确将积极推进6G创新发展，有机构认为，在标准落定与顶层商用政策催化的双重推动下，通信设备端依托确定性订单预期，有望成为核心主线。根据3家及以上机构一致预测，共2只6G概念股明年业绩有望翻倍增长。",
+      "url": "https://finance.eastmoney.com/a/202612303967458549.html",
+      "time": "2026-12-30 07:51:26",
+      "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "降息大消息！美联储突传重磅！特朗普再放狠话",
+      "title": "近期最强 连涨股出炉 这些股走出慢牛？",
+      "summary": "近期股价连续上涨个股集中在四大行业。12月29日，峨眉山A（000888）股价涨停，收盘报23.38元/股，股价再创历史新高。自12月7日启动上涨以来，峨眉山A股价在17个交易日累计上涨近130%，区间涨幅位居A股首位。12月29日晚间，峨眉山A公告，公司及控股股东、实际控制人不存在处于筹划阶段的重大事项。",
+      "url": "https://finance.eastmoney.com/a/202612303967380698.html",
+      "time": "2026-12-30 07:39:52",
+      "source": "数据宝",
+      "tag": "中国"
+    },
+    {
+      "title": "呵护跨年流动性 央行开展两千亿元七天期逆回购",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vaHAtZURPYVpBMGhhdHFMRzNuX3h3QjdoZWhid3ZzR0l6M1d6RGlnLUtpc25LMDRTS2U1NEV6aFQyOUhiOUItZktRU3RxR2dpN25aTUNKekQtb3RHOVFtSUZNckc?oc=5",
-      "time": "2026-12-28 23:20:04",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pdG1jSUZVNnQ5SWZyTE9QZ2FleG9YaUItZmktNktQYUkweVdKX2dhcVpta29PVW03SU5faEhCVS1kd0x6LUhKbjBDVlhrVm1leXlMbUljWkRvWXN1WW5PSXVR?oc=5",
+      "time": "2026-12-30 06:50:46",
       "source": "证券之星",
       "tag": "中国"
     },
     {
-      "title": "国务院关税税则委员会发布2027年关税调整方案",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTl9yQTV2N3p5X2diZTNiQk9GTjZfYU1ZU2VuakJwNXFCcTRXdkpXTXRsY01RZEpiWm5SOW1McUIycmlVTHpkNDFTLWFiTVcta2ZRaXpsbkJldGstb3VIRnFPUHZJRklqLTduWGNSdTdxQjdXdE45ckhuS3NWRFplXzVVLTdicmVQUlQ0?oc=5",
-      "time": "2026-12-28 19:57:13",
-      "source": "上海有色金属网",
+      "title": "元旦前国债逆回购“买1赚4” 低利率下节前薅羊毛不如往年",
+      "summary": "【元旦前国债逆回购“买1赚4” 低利率下节前薅羊毛不如往年】元旦假期临近，证券账户中的闲置资金如何安排，又成为部分投资者节前关注的话题。按照沪深交易所休市安排，2027年1月1日至3日休市，1月4日起照常开市。对于持有证券账户闲置资金的投资者而言，12月30日是操作1天期国债逆回购、享受跨节计息的最后一个重要窗口：当天交易1天期品种，资金12月31日即可用于场内交易，同时可以享受包括元旦假期在内的4天利息。",
+      "url": "https://forex.eastmoney.com/a/202612293967085246.html",
+      "time": "2026-12-30 06:30:26",
+      "source": "第一财经",
       "tag": "中国"
     },
     {
-      "title": "债市收盘| 央行关注非理性交易，受期货走强带动，10年国债收益率下行1BP",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0eUl3NUhiWXdIZFV0eXpXb3pZUjNmcmowdUhfd3pQbGJFR1RoY0wtbzlyUVRiWGZFYV9YRHpfYWdTTnZlUnVsUmRNOHNLOExWdGp0cFU5d3VpZENiMzlhWjY2M18zUQ?oc=5",
-      "time": "2026-12-28 19:00:44",
-      "source": "东方财富",
+      "title": "12月30日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+      "summary": "【12月30日国内四大证券报纸、重要财经媒体头版头条摘要】1、国务院国资委指导央企开展常态化稳市工作，强化考核引领，加大央企回购增持力度。2、创业板做市商制度落地，稳市力量进一步壮大，科创板优化做市商管理。3、多公司回应老挝矿业新政，称存量钾肥“不受影响”。",
+      "url": "https://finance.eastmoney.com/a/202612293967246666.html",
+      "time": "2026-12-30 06:03:36",
+      "source": "东方财富研究中心",
       "tag": "中国"
     },
     {
-      "title": "跨年前投放！央行将开展2000亿元逆回购，分析：资金面将平稳跨过年末时点｜宅男财经",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PTFpnQnFnWThOdEY1NVhFbmhUVzFCSmh6bDJJVWpuOFBxMFowRWhpU3RPeXhVaUVrZHhLbGRfdGRKNmFEYTVyTXczaXdkU082X0ZVQy1GbDNVeFZaMXJ3ZkpHU1ViUFU?oc=5",
-      "time": "2026-12-28 18:18:16",
-      "source": "中新经纬",
+      "title": "东方财富财经早餐 12月30日周三",
+      "summary": "【东方财富财经早餐 12月30日周三】1、国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问。2、两部委发布2027年实施大规模设备更新和消费品以旧换新政策。3、公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险。",
+      "url": "https://finance.eastmoney.com/a/202612293967205684.html",
+      "time": "2026-12-30 06:00:48",
+      "source": "东方财富Choice数据",
       "tag": "中国"
     },
     {
-      "title": "央行：12月29日将开展2000亿元7天期逆回购操作",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnMFF1M2VMaWRNUHZMUHoyeVJuNW9PdjhtNUEzbTRaeVh6dTZxbU9uNXVxWmZtRGxuWk9pdHhuaC02U3pzMWVVQ2RyZFUzNmxSckk3SkRZZ2RLbGhwOXdlaQ?oc=5",
-      "time": "2026-12-28 17:06:12",
-      "source": "东方财富",
+      "title": "光模块涨价？多家A股公司回应！",
+      "summary": "【光模块涨价？多家A股公司回应！】针对近期光模块价格上涨消息，有光模块上市公司向记者承认涨价，近期上游物料持续紧张，同时正在推动国产芯片验证进程。",
+      "url": "https://finance.eastmoney.com/a/202612293967166062.html",
+      "time": "2026-12-30 05:54:51",
+      "source": "证券时报",
+      "tag": "中国"
+    },
+    {
+      "title": "多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购",
+      "summary": "【多方合力稳市！国资委部署央企稳市 部分上市国企已出手回购】元旦前夕，稳市政策再度升级，国资委就央企稳市重磅发声。12月29日，国务院国资委发布答记者问，明确了下一步指导中央企业开展常态化稳市工作方面开展的五项重点工作，包括加大回购增持力度，用好配套支持政策，坚守依法合规底线，强化各方协同联动，支持地方国资稳市。",
+      "url": "https://forex.eastmoney.com/a/202612293967145486.html",
+      "time": "2026-12-30 05:48:36",
+      "source": "第一财经",
+      "tag": "中国"
+    },
+    {
+      "title": "2027年“两新”政策发布 新购新能源乘用车、家庭清洁机器人等纳入“国补”",
+      "summary": "【2027年“两新”政策发布 新购新能源乘用车、家庭清洁机器人等纳入“国补”】12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（以下简称《通知》），明确2027年“两新”政策的支持范围、补助标准、实施方式等。",
+      "url": "https://finance.eastmoney.com/a/202612293967125847.html",
+      "time": "2026-12-30 01:48:10",
+      "source": "澎湃新闻",
       "tag": "中国"
     }
   ],
   "people": [
     {
-      "title": "特朗普说美联储是美国最大的敌人",
+      "title": "特朗普关税议程陷矛盾：AI进口关税豁免推高美国贸易逆差",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51TlB0ZnlVSEtIMUxGTzdpdGN0a0VCaUFlX1gzaXFUbGtmRTBKYmFTbXFMQ25mM0lVTUZEUE13ai04ZUpuQWNsQzUzWV9OUkRsczJYTzBzYzRKVTAxQUpzYXBYaVFRdXZyQWctdnl5c0llcFNa?oc=5",
-      "time": "2026-12-29 08:23:03",
-      "source": "大河财立方",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04dHZxdGpMdzhuYWZnd3VNcl84dm9Wd21razNMdERyVU1HdU9POFlLUG1GU1FZcUVuZUhKa2lrOEVobkVkaTFiSFFUbFM4cHo0NkpoVw?oc=5",
+      "time": "2026-12-29 17:56:40",
+      "source": "虎嗅网",
       "tag": "美国"
     },
     {
-      "title": "明年起我国将调整部分商品关税税率税目；特朗普称不认为有必要对古巴采取更多行动｜21早新闻-证券之星",
+      "title": "从关税惊魂到英伟达单日暴涨31%！五图复盘2026年“特朗普交易”，总统发帖还能左右华尔街吗？",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HXzR6b0xDVEZRRXUwcTdSSmdpbFJmVVJnQ2E4ck44S2VRT3pDZmJUNlk3eld2RGRlVVowNXVnUUJXaHg4dHQwaVVrQjF2ck9jN29uNzVfVHIyamhqbFE?oc=5",
-      "time": "2026-12-29 06:58:14",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2bDF6ZWh6T1daYTItdlZSQTBHRm44Y191eXdxOHFldWJ4dG90X3JQem9mM3hIT2doNUJwVEJiZ0t4RWJFTmt2cTV2RTVxRzJnN1YzN3NkOE1KZHE3aEQ2Tg?oc=5",
+      "time": "2026-12-29 16:29:13",
       "source": "证券之星",
       "tag": "美国"
     },
     {
-      "title": "降息大消息！美联储突传重磅！特朗普再放狠话",
+      "title": "特朗普：美联储是美国“最大最危险的敌人”，正摧毁财富",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vaHAtZURPYVpBMGhhdHFMRzNuX3h3QjdoZWhid3ZzR0l6M1d6RGlnLUtpc25LMDRTS2U1NEV6aFQyOUhiOUItZktRU3RxR2dpN25aTUNKekQtb3RHOVFtSUZNckc?oc=5",
-      "time": "2026-12-28 23:20:04",
-      "source": "证券之星",
-      "tag": "中国"
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fcWZGNk1LU2tCUEt4VUlza3dhaF9sb21sOHNVN0h1dm9XRU45dHlJSE1aSG12S2hzdjFMQlI1RVFCY1ZQYzZJX2FBeEFYekhQTkwzaS1uRzhBUDYxN2pDeHA2cDF3SUFUOGtmbHljUTZBbE0?oc=5",
+      "time": "2026-12-29 08:50:00",
+      "source": "观察者网",
+      "tag": "美国"
     }
   ],
   "warnings": [
-    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）"
+    "行业板块沿用上次成功数据",
+    "海外宏观：美国CPI 同比、美国失业率、美国新增非农、美联储基准利率 本期未取到（FRED 数据源不可达）",
+    "行业产业：板块行情本期未取到"
   ]
 }
